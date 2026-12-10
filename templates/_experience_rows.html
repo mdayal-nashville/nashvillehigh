@@ -1,0 +1,17 @@
+<ul class="view-list">
+{% for e in items %}
+  <li id="{{ e.slug }}">
+    <h3>{{ e.name }}</h3>
+    <p class="muted small">{{ e.type | capitalize }}{% if e.operator %}, run by {{ e.operator }}{% endif %}{% if e.neighborhood_or_departure %}, from {{ e.neighborhood_or_departure }}{% endif %}</p>
+    {% if e.summary %}<p>{{ e.summary }}</p>{% endif %}
+    {% if e.price_note %}<p class="small"><strong>Price:</strong> {{ e.price_note }}</p>{% endif %}
+    {% set tour = affiliate('tours', 'Nashville ' ~ e.name) %}
+    {% set pass = affiliate('pool_passes', e.name) if 'pool' in (e.type or '') else None %}
+    <p class="small">
+      {% if pass %}<a class="btn btn-neon" href="{{ pass }}" rel="sponsored noopener" target="_blank">Check day-pass prices</a>{% elif tour %}<a class="btn btn-neon" href="{{ tour }}" rel="sponsored noopener" target="_blank">Check prices and dates</a>{% endif %}
+      {% if e.platforms %}<span class="muted">Listed on: {{ e.platforms | join(', ') }}.</span>{% endif %}
+    </p>
+    <p class="verified">Checked {{ fmt_date(e.last_verified) }}</p>
+  </li>
+{% endfor %}
+</ul>
