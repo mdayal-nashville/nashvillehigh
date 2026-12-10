@@ -1,0 +1,216 @@
+[
+  {
+    "name": "Helicopter Tour of Downtown Nashville",
+    "slug": "helicopter-tour-downtown-nashville-helistar",
+    "type": "helicopter tour",
+    "operator": "Helistar Aviation",
+    "neighborhood_or_departure": "John C. Tune Airport, 220 Tune Airport Dr, Nashville, TN 37209",
+    "price_note": "From $160 per person on Viator, as of December 2026. Flight time 12-15 minutes; up to 3 travelers; free cancellation up to 24 hours ahead.",
+    "platforms": [
+      "Viator"
+    ],
+    "summary": "A short flight from Tune Airport that loops over downtown landmarks such as the Parthenon, Vanderbilt, the Ryman, Nissan Stadium and the State Capitol. Weight limits apply per passenger and per group.",
+    "sources": [
+      "https://www.viator.com/Nashville-tours/Helicopter-Tours/d799-g1-c2",
+      "https://www.viator.com/tours/Nashville/Downtown-Helicopter-Tour/d799-186577P3"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Downtown & Hills Nashville Helicopter Tour",
+    "slug": "downtown-and-hills-nashville-helicopter-tour",
+    "type": "helicopter tour",
+    "operator": null,
+    "neighborhood_or_departure": null,
+    "price_note": "From $250 per person on Viator, as of December 2026. 20-25 minutes; evening flight with a choice of time slot; free cancellation.",
+    "platforms": [
+      "Viator"
+    ],
+    "summary": "The longest of the Nashville helicopter tours on Viator, pairing downtown with the surrounding hills on an evening flight. Check the listing for the operator and departure point.",
+    "sources": [
+      "https://www.viator.com/Nashville-tours/Helicopter-Tours/d799-g1-c2"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Nashville Helicopter Tour: Quick Hop",
+    "slug": "nashville-helicopter-tour-quick-hop",
+    "type": "helicopter tour",
+    "operator": null,
+    "neighborhood_or_departure": null,
+    "price_note": "From $90 on Viator, as of December 2026. 7-10 minutes; private tour; free cancellation.",
+    "platforms": [
+      "Viator"
+    ],
+    "summary": "The cheapest way into the air over Nashville on Viator: a private hop of under ten minutes. Check the listing for the operator and departure point.",
+    "sources": [
+      "https://www.viator.com/Nashville-tours/Helicopter-Tours/d799-g1-c2"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Nashville: Downtown Helicopter Tour",
+    "slug": "nashville-downtown-helicopter-tour-fly-heli",
+    "type": "helicopter tour",
+    "operator": "Fly Heli Nashville",
+    "neighborhood_or_departure": "John C. Tune Airport, 220 Tune Airport Dr, Nashville, TN 37209",
+    "price_note": "From $160 per person on GetYourGuide, as of December 2026. 15-20 minutes; free cancellation up to 24 hours ahead.",
+    "platforms": [
+      "GetYourGuide"
+    ],
+    "summary": "A small-group flight over the skyline, Broadway, the Cumberland River, Nissan Stadium, Music Row and Centennial Park. Departs from and returns to Tune Airport.",
+    "sources": [
+      "https://www.getyourguide.com/nashville-l1279/nashville-downtown-helicopter-tour-t418686/",
+      "https://www.getyourguide.com/tennessee-l840/air-helicopter-tours-tc44/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Middle Tennessee Hot Air Adventures",
+    "slug": "middle-tennessee-hot-air-adventures",
+    "type": "hot-air balloon ride",
+    "operator": "Middle Tennessee Hot Air Adventures",
+    "neighborhood_or_departure": "Franklin, TN area (listed address I-65 and Hwy 96, Franklin, TN 37064; launch site not stated)",
+    "price_note": null,
+    "platforms": [
+      "direct"
+    ],
+    "summary": "A Franklin-based balloon company serving the Nashville area, flying over quiet countryside with hollows, lakes and rolling hills rather than downtown. Book on the operator's own site, tnballoon.com, which doesn't publish prices.",
+    "sources": [
+      "https://visitfranklin.com/see-and-do/middle-tennessee-hot-air-adventures"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "The Westin Nashville rooftop pool day pass",
+    "slug": "westin-nashville-rooftop-pool-day-pass",
+    "type": "rooftop pool day pass",
+    "operator": "The Westin Nashville",
+    "neighborhood_or_departure": "SoBro / Downtown",
+    "price_note": "Day pass from $30 and cabana from $200 on ResortPass, as of December 2026. ResortPass's own blog has said this pool requires a hotel stay, so confirm before you book.",
+    "platforms": [
+      "ResortPass"
+    ],
+    "summary": "Pool access on the Westin's 27th floor, home of the L27 rooftop lounge. Reports disagree on whether non-guests can use the pool, so confirm on the booking page.",
+    "sources": [
+      "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop",
+      "https://www.resortpass.com/blog/rooftop-pool-nashville/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Four Seasons Hotel Nashville pool day pass",
+    "slug": "four-seasons-nashville-pool-day-pass",
+    "type": "rooftop pool day pass",
+    "operator": "Four Seasons Hotel and Spa Nashville",
+    "neighborhood_or_departure": "Downtown / SoBro",
+    "price_note": "Day pass from $50, daybed from $165, cabana from $500 on ResortPass, as of December 2026.",
+    "platforms": [
+      "ResortPass"
+    ],
+    "summary": "Pool day access at the Four Seasons, listed by ResortPass under Nashville rooftop pools, with daybeds and cabanas as upgrades.",
+    "sources": [
+      "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "The Joseph pool day pass",
+    "slug": "the-joseph-nashville-pool-day-pass",
+    "type": "rooftop pool day pass",
+    "operator": "The Joseph, a Luxury Collection Hotel, Nashville",
+    "neighborhood_or_departure": "SoBro",
+    "price_note": "Day pass from $65; spa pass from $145 on ResortPass, as of December 2026.",
+    "platforms": [
+      "ResortPass"
+    ],
+    "summary": "Day access to The Joseph's pool, listed by ResortPass under Nashville rooftop pools, with a spa-pass option.",
+    "sources": [
+      "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop",
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Grand Hyatt Nashville pool day pass",
+    "slug": "grand-hyatt-nashville-pool-day-pass",
+    "type": "rooftop pool day pass",
+    "operator": "Grand Hyatt Nashville",
+    "neighborhood_or_departure": "Downtown / Upper Broadway",
+    "price_note": "Day pass from $50; cabana from $250; massage from $100 on ResortPass, as of December 2026.",
+    "platforms": [
+      "ResortPass"
+    ],
+    "summary": "Pool access at the Grand Hyatt, the hotel that is also home to the lou/na rooftop bar.",
+    "sources": [
+      "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop",
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Hyatt Centric Downtown Nashville rooftop pool day pass",
+    "slug": "hyatt-centric-downtown-nashville-rooftop-pool-day-pass",
+    "type": "rooftop pool day pass",
+    "operator": "Hyatt Centric Downtown Nashville",
+    "neighborhood_or_departure": "Downtown",
+    "price_note": "Day pass from $50; daybed from $125 on ResortPass, as of December 2026.",
+    "platforms": [
+      "ResortPass"
+    ],
+    "summary": "Rooftop pool access with towel service and poolside food and drinks from Lala's Pool Bar.",
+    "sources": [
+      "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop",
+      "https://www.resortpass.com/blog/rooftop-pool-nashville/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Margaritaville Hotel Nashville pool day pass",
+    "slug": "margaritaville-hotel-nashville-pool-day-pass",
+    "type": "rooftop pool day pass",
+    "operator": "Margaritaville Hotel Nashville",
+    "neighborhood_or_departure": null,
+    "price_note": "Day pass from $35; cabana from $300 on ResortPass, as of December 2026.",
+    "platforms": [
+      "ResortPass"
+    ],
+    "summary": "A lower-priced pool day pass, listed by ResortPass under Nashville rooftop pools.",
+    "sources": [
+      "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Hilton Nashville Green Hills pool day pass",
+    "slug": "hilton-nashville-green-hills-pool-day-pass",
+    "type": "rooftop pool day pass",
+    "operator": "Hilton Nashville Green Hills",
+    "neighborhood_or_departure": "Green Hills",
+    "price_note": "Day pass from $25 on ResortPass, as of December 2026.",
+    "platforms": [
+      "ResortPass"
+    ],
+    "summary": "The cheapest pool pass in ResortPass's Nashville rooftop-pool results, away from downtown.",
+    "sources": [
+      "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Courtyard Nashville Green Hills pool day pass",
+    "slug": "courtyard-nashville-green-hills-pool-day-pass",
+    "type": "rooftop pool day pass",
+    "operator": "Courtyard Nashville Green Hills",
+    "neighborhood_or_departure": "Green Hills",
+    "price_note": "Day pass from $30 on ResortPass, as of December 2026.",
+    "platforms": [
+      "ResortPass"
+    ],
+    "summary": "A basic pool day pass in Green Hills, listed by ResortPass under Nashville rooftop pools.",
+    "sources": [
+      "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop"
+    ],
+    "last_verified": "2026-12-10"
+  }
+]

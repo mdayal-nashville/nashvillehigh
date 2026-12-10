@@ -1,0 +1,103 @@
+[
+  {
+    "name": "John Seigenthaler Pedestrian Bridge",
+    "slug": "john-seigenthaler-pedestrian-bridge",
+    "neighborhood": "Downtown / East Nashville (spans the Cumberland River)",
+    "address_or_location": "Walking bridge over the Cumberland River linking downtown and East Nashville (also called the Shelby Street Pedestrian Bridge)",
+    "what_you_see": "Downtown skyline across the river, including the AT&T 'Batman' building, Riverfront Park and city lights reflected in the water",
+    "best_time": "Sunrise and sunset; also popular at night for skyline photos",
+    "access_notes": "Pedestrian-only bridge. The Old Town Trolley evening 'Soul of Music City' tour includes a walk across it.",
+    "fee": null,
+    "summary": "A car-free span over the Cumberland that puts the whole downtown skyline in front of you, with the river doubling the lights after dark. It's the skyline photo spot local guides mention most.",
+    "sources": [
+      "https://www.trolleytours.com/nashville/scenic-views",
+      "https://www.trolleytours.com/nashville/photo-spots-night",
+      "https://www.opry.com/stories/nashville-s-top-photography-spots"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Love Circle",
+    "slug": "love-circle",
+    "neighborhood": "Hillsboro-West End (near Vanderbilt University)",
+    "address_or_location": "3436 Love Circle, Nashville, TN 37212 (hilltop loop road between West End and Natchez Trace)",
+    "what_you_see": "A wide, tree-framed panorama of the downtown skyline from one of the highest points in the city, including the AT&T 'Batman' building",
+    "best_time": "Sunrise and sunset, with golden hour the busiest time. Also a known spot for watching July 4th fireworks.",
+    "access_notes": "Residential area, so be respectful of neighbors. The park closes at 9 p.m. Approach roads are steep and narrow with only limited roadside parking at the top; no restrooms or seating, and not wheelchair accessible.",
+    "fee": "Free",
+    "summary": "A small hilltop loop in a West End neighborhood that delivers the classic long-lens shot of downtown. Arrive early for a spot along the edge and leave before the 9 p.m. closing.",
+    "sources": [
+      "https://www.trolleytours.com/nashville/scenic-views",
+      "https://www.trolleytours.com/nashville/photo-spots-night",
+      "https://www.opry.com/stories/nashville-s-top-photography-spots",
+      "https://www.adorama.com/alc/photo-spots-nashville",
+      "https://www.nomadotravel.app/en/attractions/love-circle"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Bicentennial Capitol Mall State Park",
+    "slug": "bicentennial-capitol-mall-state-park",
+    "neighborhood": "Downtown / Germantown",
+    "address_or_location": "Downtown Nashville, below (north of) the Tennessee State Capitol",
+    "what_you_see": "Looking south across the amphitheater to the State Capitol on its hilltop with the modern skyline behind it; the park also has a 200-foot granite state map, a 95-bell carillon and 31 fountains",
+    "best_time": null,
+    "access_notes": "Hosts the free New Year's Eve Big Bash concert, so expect closures and crowds around Dec. 31.",
+    "fee": "Free",
+    "summary": "A long state-park mall that frames the Capitol and downtown towers in one view. It doubles as the city's New Year's Eve concert ground.",
+    "sources": [
+      "https://www.visitmusiccity.com/explore-nashville/trip-ideas/free-things-to-do",
+      "https://www.trolleytours.com/nashville/scenic-views",
+      "https://nashvilleguru.com/13943/new-years-eve-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Wasioto Park (formerly Cumberland Park)",
+    "slug": "wasioto-park",
+    "neighborhood": "East Bank (Cumberland River)",
+    "address_or_location": "East bank of the Cumberland River, facing downtown",
+    "what_you_see": "Downtown skyline across the river, including the Batman building; the Ghost Ballet sculpture sits on the East Bank shoreline nearby",
+    "best_time": "Sunrise and sunset",
+    "access_notes": "Riverfront park with lawns, a play area and an outdoor amphitheater. Metro Parks renamed it from Cumberland Park in December 2024; Wasioto is the original Shawnee name for the Cumberland River.",
+    "fee": "Free",
+    "summary": "A riverside park on the east bank that looks straight back at downtown, good for families and skyline photos. Older guides still call it Cumberland Park.",
+    "sources": [
+      "https://www.visitmusiccity.com/explore-nashville/trip-ideas/free-things-to-do",
+      "https://www.trolleytours.com/nashville/scenic-views",
+      "https://nashville.gov/departments/parks/news/cumberland-park-now-officially-wasioto-park"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Riverfront Park",
+    "slug": "riverfront-park",
+    "neighborhood": "Downtown",
+    "address_or_location": "Downtown riverfront on the west (downtown) bank of the Cumberland River",
+    "what_you_see": "Skyline angles along the river, the Batman building, and the Ghost Ballet sculpture across the water on the East Bank",
+    "best_time": "Sunrise and sunset",
+    "access_notes": "The Green at Riverfront Park is used as a stage area during the Let Freedom Sing July 4th celebration.",
+    "fee": null,
+    "summary": "Downtown's riverside green, steps from Lower Broadway, with views up and down the Cumberland. A natural pairing with the Pedestrian Bridge.",
+    "sources": [
+      "https://www.trolleytours.com/nashville/scenic-views",
+      "https://www.newschannel5.com/news/state/tennessee/davidson-county/visit-music-city-reveals-lineup-for-2026-let-freedom-sing-music-city-july-4th"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Rolling Mill Hill",
+    "slug": "rolling-mill-hill",
+    "neighborhood": "Rolling Mill Hill (just east of SoBro)",
+    "address_or_location": "About half a mile from downtown, just east of SoBro, on the former Metro General Hospital and trolley barn site",
+    "what_you_see": "Elevated views over the city that make it a popular skyline photo spot",
+    "best_time": null,
+    "access_notes": "Mostly residential and mixed-use, with no single named public overlook and no dedicated public parking.",
+    "fee": null,
+    "summary": "A redeveloped hilltop neighborhood just southeast of downtown, known for skyline views. It's a residential area, so look for public sidewalks and green spaces rather than private property.",
+    "sources": [
+      "https://nashvilleguru.com/46010/rolling-mill-hill-guide"
+    ],
+    "last_verified": "2026-12-10"
+  }
+]

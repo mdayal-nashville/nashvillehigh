@@ -1,0 +1,251 @@
+[
+  {
+    "name": "The Westin Nashville",
+    "slug": "the-westin-nashville",
+    "neighborhood": "SoBro",
+    "rooftop_name": "L27 Rooftop Lounge (27th-floor rooftop with pool)",
+    "rooftop_type": "bar and pool",
+    "open_to_public": true,
+    "access_note": "ResortPass's blog says the L27 lounge is open to the public while the pool needs a hotel stay; ResortPass's Dec 2026 search nonetheless lists a pool day pass from $30.",
+    "website": null,
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://www.resortpass.com/blog/rooftop-pool-nashville/",
+      "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Four Seasons Hotel Nashville",
+    "slug": "four-seasons-hotel-nashville",
+    "neighborhood": "Downtown",
+    "rooftop_name": "Rivière Rooftop",
+    "rooftop_type": "bar and pool",
+    "open_to_public": true,
+    "access_note": "Non-guests can buy a pool day pass on ResortPass (from $50, Dec 2026); public access to the rooftop bar itself not stated.",
+    "website": null,
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "1 Hotel Nashville",
+    "slug": "1-hotel-nashville",
+    "neighborhood": "Downtown",
+    "rooftop_name": "Harriet's Rooftop",
+    "rooftop_type": "bar",
+    "open_to_public": null,
+    "access_note": "Sells public tickets for its NYE 2026 party; general walk-in policy not stated.",
+    "website": null,
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://nashvilleguru.com/13943/new-years-eve-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Thompson Nashville",
+    "slug": "thompson-nashville",
+    "neighborhood": "The Gulch",
+    "rooftop_name": "L.A. Jackson",
+    "rooftop_type": "bar",
+    "open_to_public": null,
+    "access_note": null,
+    "website": null,
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "W Nashville",
+    "slug": "w-nashville",
+    "neighborhood": "The Gulch",
+    "rooftop_name": "Butterfly (rooftop bar); WET Deck (pool)",
+    "rooftop_type": "bar and pool",
+    "open_to_public": true,
+    "access_note": "ResortPass's blog lists WET Deck day passes, daybeds, cabanas and a night-swim pass; WET Deck did not appear in ResortPass's Dec 2026 rooftop-pool search.",
+    "website": null,
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://www.resortpass.com/blog/rooftop-pool-nashville/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Grand Hyatt Nashville",
+    "slug": "grand-hyatt-nashville",
+    "neighborhood": "Downtown",
+    "rooftop_name": "lou/na",
+    "rooftop_type": "bar and pool",
+    "open_to_public": true,
+    "access_note": "Pool day passes sold on ResortPass (from $50, Dec 2026); rooftop bar walk-in policy not stated.",
+    "website": null,
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "The Joseph, a Luxury Collection Hotel, Nashville",
+    "slug": "the-joseph-nashville",
+    "neighborhood": "SoBro",
+    "rooftop_name": "Denim",
+    "rooftop_type": "bar and pool",
+    "open_to_public": true,
+    "access_note": "Pool day pass from $65 on ResortPass (Dec 2026). Nashville Guru listed Denim as reopening in spring 2026; current status not confirmed.",
+    "website": null,
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Virgin Hotels Nashville",
+    "slug": "virgin-hotels-nashville",
+    "neighborhood": "Midtown",
+    "rooftop_name": "The Pool Club (14th-floor rooftop)",
+    "rooftop_type": "pool",
+    "open_to_public": true,
+    "access_note": "ResortPass's blog lists Pool Club day passes plus VIP sofas, daybeds and cabanas; Nashville Guru says to reserve a cabana for access. Not shown in ResortPass's Dec 2026 rooftop-pool search.",
+    "website": null,
+    "sources": [
+      "https://www.resortpass.com/blog/rooftop-pool-nashville/",
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Conrad Nashville",
+    "slug": "conrad-nashville",
+    "neighborhood": "Midtown",
+    "rooftop_name": "Rooftop terrace and pool club",
+    "rooftop_type": "pool",
+    "open_to_public": true,
+    "access_note": "ResortPass's blog lists a day pass, poolside daybed and cabana; not shown in ResortPass's Dec 2026 rooftop-pool search.",
+    "website": null,
+    "sources": [
+      "https://www.resortpass.com/blog/rooftop-pool-nashville/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Hyatt Centric Downtown Nashville",
+    "slug": "hyatt-centric-downtown-nashville",
+    "neighborhood": "Downtown",
+    "rooftop_name": "Rooftop pool with Lala's Pool Bar",
+    "rooftop_type": "bar and pool",
+    "open_to_public": true,
+    "access_note": "Pool day pass from $50 on ResortPass (Dec 2026).",
+    "website": null,
+    "sources": [
+      "https://www.resortpass.com/blog/rooftop-pool-nashville/",
+      "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Hotel Fraye",
+    "slug": "hotel-fraye",
+    "neighborhood": "Midtown",
+    "rooftop_name": "Eddie Ate Dynamite (rooftop bar) and 7th-floor heated rooftop pool",
+    "rooftop_type": "bar and pool",
+    "open_to_public": true,
+    "access_note": "ResortPass's blog lists a day pass or cabana for the pool; not shown in ResortPass's Dec 2026 rooftop-pool search.",
+    "website": null,
+    "sources": [
+      "https://www.resortpass.com/blog/rooftop-pool-nashville/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Holston House Nashville",
+    "slug": "holston-house-nashville",
+    "neighborhood": "Downtown",
+    "rooftop_name": "Heirloom",
+    "rooftop_type": "bar and pool",
+    "open_to_public": true,
+    "access_note": "ResortPass's blog says the rooftop bar welcomes visitors while the pool is for hotel guests.",
+    "website": null,
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://www.resortpass.com/blog/rooftop-pool-nashville/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "AC Hotel Nashville Downtown",
+    "slug": "ac-hotel-nashville-downtown",
+    "neighborhood": "Downtown",
+    "rooftop_name": "rtb! (rooftop bar); separate terrace pool with Aqua Lyrics bar",
+    "rooftop_type": "bar",
+    "open_to_public": null,
+    "access_note": "ResortPass's blog says the terrace pool is for hotel guests only; rooftop bar policy not stated.",
+    "website": null,
+    "sources": [
+      "https://www.resortpass.com/blog/rooftop-pool-nashville/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Canopy by Hilton Nashville Gulch",
+    "slug": "canopy-by-hilton-nashville-gulch",
+    "neighborhood": "The Gulch",
+    "rooftop_name": "COA Rooftop",
+    "rooftop_type": "bar",
+    "open_to_public": null,
+    "access_note": null,
+    "website": null,
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Moxy Nashville Downtown",
+    "slug": "moxy-nashville-downtown",
+    "neighborhood": "Downtown",
+    "rooftop_name": "Moxy Rooftop Downtown",
+    "rooftop_type": "bar",
+    "open_to_public": null,
+    "access_note": null,
+    "website": null,
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Waymore's Guest House",
+    "slug": "waymores-guest-house",
+    "neighborhood": "East Nashville",
+    "rooftop_name": "Tall Tales Rooftop",
+    "rooftop_type": "bar",
+    "open_to_public": null,
+    "access_note": null,
+    "website": null,
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Margaritaville Hotel Nashville",
+    "slug": "margaritaville-hotel-nashville",
+    "neighborhood": "Downtown",
+    "rooftop_name": null,
+    "rooftop_type": "pool",
+    "open_to_public": true,
+    "access_note": "Listed in ResortPass's Nashville rooftop-pool search with a day pass from $35 (Dec 2026).",
+    "website": null,
+    "sources": [
+      "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  }
+]
