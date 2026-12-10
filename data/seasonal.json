@@ -1,0 +1,194 @@
+{
+  "nye_2026": {
+    "event_name": "Jack Daniel's New Year's Eve Live: Nashville's Big Bash",
+    "date": "2026-12-31",
+    "day_of_week": "Thursday",
+    "rings_in": 2027,
+    "location": "Bicentennial Capitol Mall State Park",
+    "neighborhood": "Downtown / Germantown",
+    "admission": "Free and open to the public; a ticketed Gold Circle Party offers VIP stage viewing",
+    "gates_open": "5:30 p.m.",
+    "headliners": [
+      "Little Big Town",
+      "The Red Clay Strays",
+      "HARDY",
+      "Russell Dickerson"
+    ],
+    "headliner_note": "Little Big Town, The Red Clay Strays and HARDY were announced Oct. 20, 2026; Russell Dickerson appears on Visit Music City's event page. Organizers said more performers would be added.",
+    "midnight": "Music Note Drop at midnight from a 138-foot tower; a 'Raising of the Note' opens the night",
+    "fireworks": "Fireworks are part of the show (with confetti and the midnight Note Drop)",
+    "fireworks_time": null,
+    "broadcast": "CBS, 7-9 p.m. CT and 9:30 p.m.-12:05 a.m. CT; streams on Paramount+ (Premium)",
+    "edition": "18th annual New Year's Eve concert; 10th held at Bicentennial Park",
+    "bag_policy": "No backpacks, coolers or umbrellas; clear bags, small clear wallets/cases (4.5 x 6.5 in) and personal cameras allowed; all items subject to search",
+    "accessibility": "ADA viewing areas off Sixth Avenue and on Jackson Street between Sixth and Seventh; ASL interpreter near the Nashville Farmers' Market; free KultureCity sensory bags; a Sober Space for the recovery community",
+    "food": "Food trucks on Rep. John Lewis Way and at Countdown Square (Sixth Ave and Harrison); ID checked for alcohol",
+    "planning_notes": "Road closures begin in mid-December; expect tens of thousands of attendees, loud music and fireworks; dress for the weather and expect to stand on grass",
+    "sources": [
+      "https://www.wsmv.com/2026/10/20/new-headliners-announced-nashvilles-new-years-eve-big-bash-heres-what-know/",
+      "https://www.visitmusiccity.com/newyearseve",
+      "https://www.axios.com/local/nashville/2026/10/21/nashville-new-years-eve-tv-specials",
+      "https://nashvilleguru.com/13943/new-years-eve-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  "rooftop_nye_events": [
+    {
+      "venue": "L27 Rooftop Lounge (The Westin Nashville)",
+      "event_note": "NYElectric 2027 party for Dec. 31, 2026; The Rooftop Guide notes partial fireworks views",
+      "ticket_note": "General admission from $124 per person including a 4-hour open bar; VIP bottle service and hotel packages priced on the booking page (per The Rooftop Guide, updated Nov. 23, 2026)",
+      "sources": [
+        "https://www.therooftopguide.com/nashville/rooftop-new-years-eve-nashville.html"
+      ],
+      "rooftop_slug": "l27-rooftop-westin"
+    },
+    {
+      "venue": "L.A. Jackson (Thompson Nashville, The Gulch)",
+      "event_note": "'Diamonds Are Forever' rooftop party, 9 p.m.-1 a.m., with a DJ",
+      "ticket_note": "The Rooftop Guide lists tiers of $150 pre-sale, $250 early bird and $350 regular, plus private VIP tables at $5,000 for up to 10; Nashville Guru (Dec. 9, 2026) shows tickets from $350, suggesting the lower tiers are gone",
+      "sources": [
+        "https://www.therooftopguide.com/nashville/rooftop-new-years-eve-nashville.html",
+        "https://nashvilleguru.com/13943/new-years-eve-nashville"
+      ],
+      "rooftop_slug": "la-jackson-thompson"
+    },
+    {
+      "venue": "Harriet's Rooftop (1 Hotel Nashville)",
+      "event_note": "New Year's Eve rooftop party with skyline views, 9 p.m.-1 a.m.; open bar until midnight, cash bar after",
+      "ticket_note": "Tiers of $125, $150 and $200 per person",
+      "sources": [
+        "https://www.therooftopguide.com/nashville/rooftop-new-years-eve-nashville.html",
+        "https://nashvilleguru.com/13943/new-years-eve-nashville"
+      ],
+      "rooftop_slug": "harriets-rooftop-1-hotel"
+    },
+    {
+      "venue": "lou/na (Grand Hyatt Nashville)",
+      "event_note": "Rooftop party starting at 8 p.m. with a midnight toast (listed by Nashville Guru as 'Grand Beginnings')",
+      "ticket_note": "Tickets from $200",
+      "sources": [
+        "https://nashvilleguru.com/13943/new-years-eve-nashville"
+      ],
+      "rooftop_slug": "lou-na-grand-hyatt"
+    },
+    {
+      "venue": "Butterfly (W Nashville, The Gulch)",
+      "event_note": "'Midnight Masquerade' rooftop party starting at 8 p.m.",
+      "ticket_note": "Early-bird $45, then $55; open bar is an $80 add-on",
+      "sources": [
+        "https://nashvilleguru.com/13943/new-years-eve-nashville"
+      ],
+      "rooftop_slug": "butterfly-w-nashville"
+    },
+    {
+      "venue": "Goodnight Nashville (High Roller Club rooftop)",
+      "event_note": "'High Stakes' party; The Rooftop Guide says the High Roller Club rooftop has views of the river fireworks",
+      "ticket_note": "High Roller Club rooftop from $150 per person; Honky Tonk GA (no rooftop) from $25; Buddy's Backroom and VIP tables priced higher",
+      "sources": [
+        "https://www.therooftopguide.com/nashville/rooftop-new-years-eve-nashville.html"
+      ],
+      "rooftop_slug": null
+    },
+    {
+      "venue": "Skydeck on Broadway (atop Assembly Food Hall)",
+      "event_note": "'Nashville Time Machine NYE 2027'",
+      "ticket_note": "General admission includes a midnight champagne toast; VIP, cocktail-club and table options priced on the booking page",
+      "sources": [
+        "https://www.therooftopguide.com/nashville/rooftop-new-years-eve-nashville.html"
+      ],
+      "rooftop_slug": null
+    },
+    {
+      "venue": "The Hampton Social (rooftop)",
+      "event_note": "Annual heated rooftop party with open bar and DJ",
+      "ticket_note": "Sources differ: The Rooftop Guide lists early bird $142.55 (tax, fees and gratuity included) with later tiers $170.66-$226.88 and VIP booths $2,110-$3,093.75; Nashville Guru lists tickets from $120",
+      "sources": [
+        "https://www.therooftopguide.com/nashville/rooftop-new-years-eve-nashville.html",
+        "https://nashvilleguru.com/13943/new-years-eve-nashville"
+      ],
+      "rooftop_slug": "hampton-social-nashville"
+    },
+    {
+      "venue": "Acme Feed & Seed",
+      "event_note": "'Acme's Midnight Rodeo'; rooftop igloos available as a VIP option",
+      "ticket_note": "General admission free (21+); VIP tables and rooftop igloos priced on the booking page",
+      "sources": [
+        "https://www.therooftopguide.com/nashville/rooftop-new-years-eve-nashville.html"
+      ],
+      "rooftop_slug": "acme-feed-and-seed"
+    },
+    {
+      "venue": "Friends In Low Places",
+      "event_note": "Heated, covered rooftop with DJs",
+      "ticket_note": "$72-$119; heated-rooftop VIP entry available",
+      "sources": [
+        "https://nashvilleguru.com/13943/new-years-eve-nashville"
+      ],
+      "rooftop_slug": "oasis-rooftop-friends-in-low-places"
+    },
+    {
+      "venue": "Posty's",
+      "event_note": "Rooftop with live entertainment from 7 p.m. to close",
+      "ticket_note": "General admission from $60.29",
+      "sources": [
+        "https://nashvilleguru.com/13943/new-years-eve-nashville"
+      ],
+      "rooftop_slug": null
+    },
+    {
+      "venue": "Ole Red",
+      "event_note": "Rooftop DJ set",
+      "ticket_note": "VIP tickets from $59",
+      "sources": [
+        "https://nashvilleguru.com/13943/new-years-eve-nashville"
+      ],
+      "rooftop_slug": "the-lookout-ole-red"
+    },
+    {
+      "venue": "SkyBar (Capitol View)",
+      "event_note": "SkyBar Rooftop NYE Party",
+      "ticket_note": "From $75",
+      "sources": [
+        "https://nashvilleguru.com/13943/new-years-eve-nashville"
+      ],
+      "rooftop_slug": null
+    },
+    {
+      "venue": "The Twelve Thirty Club",
+      "event_note": "'Casino Nights Glamour' (included in The Rooftop Guide's NYE roundup)",
+      "ticket_note": "General admission $375++ per person; VIP tables $3,500++ to $16,500++",
+      "sources": [
+        "https://www.therooftopguide.com/nashville/rooftop-new-years-eve-nashville.html"
+      ],
+      "rooftop_slug": "twelve-thirty-club"
+    }
+  ],
+  "july4": {
+    "event_name": "Let Freedom Sing! Music City July 4th",
+    "date_pattern": "Held over the Fourth of July in downtown Nashville; the 2026 edition ran July 3-4, with the fireworks and drone show closing the night of July 4. Dates for 2027 not yet announced in sources read.",
+    "admission": "Free and open to the public (2026)",
+    "location": "Downtown Nashville; 2026 stages included the Main Stage at First and Broadway, The Green at Riverfront Park, the Family Fun Zone at Walk of Fame Park, and Public Square Park",
+    "fireworks_location": null,
+    "fireworks_time": null,
+    "fireworks_note": "In 2026 the Nashville Symphony played from Ascend Amphitheater at 9:30 p.m. ahead of the fireworks and drone show, which used 1,000 drones, more than 1,000 floating flares and 12-inch shells (the largest used in Nashville, per organizers). Exact launch site and start time were not stated in the sources read.",
+    "broadcast_2026": "ABC special 'Disney Celebrates America: Nashville's Star-Spangled Bash', 7-10 p.m. CDT",
+    "headliners_2026": [
+      "The All-American Rejects",
+      "Boyz II Men",
+      "Brothers Osborne",
+      "Clint Black",
+      "Lauren Daigle",
+      "NE-YO",
+      "Nick Jonas",
+      "Sublime"
+    ],
+    "attendance_note": "The 2025 celebration drew a record 365,000 attendees, as reported by NewsChannel 5",
+    "viewing_tip": "Love Circle is a known hilltop spot for watching the July 4th fireworks",
+    "sources": [
+      "https://www.newschannel5.com/news/state/tennessee/davidson-county/visit-music-city-reveals-lineup-for-2026-let-freedom-sing-music-city-july-4th",
+      "https://www.wsmv.com/2026/07/01/nashvilles-largest-ever-july-4th-celebration-set-this-weekend/",
+      "https://www.trolleytours.com/nashville/scenic-views"
+    ],
+    "last_verified": "2026-12-10"
+  }
+}
