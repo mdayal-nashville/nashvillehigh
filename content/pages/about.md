@@ -9,7 +9,7 @@ Nashville High is an independent guide to the city from above: rooftop bars and 
 
 Every listing carries a date. On that date we compared it with the venue's own website and recent local reporting, and we link those sources at the bottom of each page. If we could not confirm something, such as the floor number, whether a rooftop is heated, or whether kids can come, we say "not confirmed" rather than guess.
 
-Listings are re-checked on a rolling schedule, so each one is looked at roughly once a month, and sooner when news breaks about an opening, closing or renovation. Rooftops that close are removed from the lists.
+Each week we re-check a batch of listings, starting with the ones checked longest ago, and we check sooner when news breaks about an opening, closing or renovation. The date on each listing tells you when it was last checked. Rooftops that close are removed from the lists.
 
 ## How we use software
 
