@@ -1,0 +1,645 @@
+[
+  {
+    "name": "Paramount Tower (1010 Church)",
+    "slug": "paramount-tower-1010-church",
+    "tenure": "mixed",
+    "status": "under construction",
+    "neighborhood": "Downtown",
+    "address": "1010 Church Street",
+    "floors": 60,
+    "height_ft": 750,
+    "year_completed": 2028,
+    "units": 500,
+    "developer": "Giarratana Development",
+    "amenities": [
+      "structured parking (517 spaces)"
+    ],
+    "price_note": null,
+    "summary": "Giarratana's 60-story tower is set to become Tennessee's tallest building, combining for-sale condominiums with rental apartments. A late-November 2026 report put construction past the halfway mark and ahead of schedule.",
+    "sources": [
+      "https://fox17.com/news/local/paramount-tower-construction-ahead-of-schedule-set-to-become-tennessees-tallest-building",
+      "https://www.skyscrapercenter.com/building/paramount-tower/35414",
+      "https://skyscrapercenter.com/city/nashville",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "505",
+    "slug": "505-church",
+    "tenure": "mixed",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": "505 Church Street",
+    "floors": 45,
+    "height_ft": 522,
+    "year_completed": 2018,
+    "units": 528,
+    "developer": "Giarratana Development",
+    "amenities": [
+      "45,000 sq ft amenity level",
+      "ground-floor restaurant and retail",
+      "parking garage (690 spaces)"
+    ],
+    "price_note": null,
+    "summary": "Giarratana's 505 combines rental apartments and condominiums in one downtown tower, and is often cited as Tennessee's tallest residential building. Published heights for it vary; we use the Council on Tall Buildings' figure.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/505_(Nashville)",
+      "https://skyscrapercenter.com/city/nashville",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville",
+      "https://www.highrises.com/buildings/nashville_tn"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Four Seasons Hotel and Private Residences Nashville",
+    "slug": "four-seasons-private-residences-nashville",
+    "tenure": "hotel residences",
+    "status": "completed",
+    "neighborhood": "SoBro",
+    "address": "151 1st Avenue South",
+    "floors": 40,
+    "height_ft": 539,
+    "year_completed": 2022,
+    "units": 143,
+    "developer": "AECOM Capital; Congress Group",
+    "amenities": [
+      "on-site Four Seasons hotel (235 rooms)",
+      "parking (368 spaces)"
+    ],
+    "price_note": null,
+    "summary": "This SoBro tower stacks private residences above a Four Seasons hotel and is the second-tallest completed building in Nashville. Solomon Cordwell Buenz designed it.",
+    "sources": [
+      "https://www.skyscrapercenter.com/building/four-seasons-hotel-and-private-residences/32611",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville",
+      "https://www.highrises.com/buildings/nashville_tn"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Prime (801 Church)",
+    "slug": "prime-801-church",
+    "tenure": null,
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": "801 Church Street",
+    "floors": 39,
+    "height_ft": 456,
+    "year_completed": 2024,
+    "units": 350,
+    "developer": "Giarratana Development",
+    "amenities": [
+      "parking (499 spaces)"
+    ],
+    "price_note": null,
+    "summary": "Prime is a 39-story Giarratana tower designed by Goettsch Partners that was completed in 2024.",
+    "sources": [
+      "https://www.skyscrapercenter.com/building/prime/40904",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Alcove",
+    "slug": "alcove",
+    "tenure": "apartment",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": "900 Church Street",
+    "floors": 34,
+    "height_ft": 419,
+    "year_completed": 2023,
+    "units": 356,
+    "developer": "Giarratana Development",
+    "amenities": [],
+    "price_note": null,
+    "summary": "Alcove is a 34-story Giarratana rental tower on Church Street designed by Goettsch Partners. It won a 2024 award of excellence from the Council on Tall Buildings and Urban Habitat in its height category.",
+    "sources": [
+      "https://skyscrapercenter.com/building/alcove/38121",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "The Emory at Nashville Yards",
+    "slug": "the-emory-nashville-yards",
+    "tenure": "condo",
+    "status": "completed",
+    "neighborhood": "Nashville Yards",
+    "address": "930 Commerce Street",
+    "floors": null,
+    "height_ft": 420,
+    "year_completed": 2025,
+    "units": 312,
+    "developer": "Southwest Value Partners (with Streetlights Residential)",
+    "amenities": [
+      "third-floor pool deck with spa",
+      "grilling stations",
+      "fitness center",
+      "game room",
+      "resident bar",
+      "golf simulator",
+      "co-working space",
+      "dog park and pet wash"
+    ],
+    "price_note": "A 1-bed of about 937 sq ft was listed at $499,900 in Aug 2026, with HOA of about $693/month (brokerage listing site)",
+    "summary": "The Emory is the for-sale condominium tower at Nashville Yards, offering one- and two-bedroom units. Its sister tower, The Everett, is rental-only. Sales launched in late 2024, and move-ins were planned to start in early 2025.",
+    "sources": [
+      "https://www.nashvilleyards.com/wp-content/uploads/2024/11/The-Emory-For-Sale-Nashville-Yards-Press-Release-10.31.24.pdf",
+      "https://www.weichert.com/137780823/",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "The Everett at Nashville Yards",
+    "slug": "the-everett-nashville-yards",
+    "tenure": "apartment",
+    "status": "completed",
+    "neighborhood": "Nashville Yards",
+    "address": "960 Commerce Street",
+    "floors": 33,
+    "height_ft": 371,
+    "year_completed": 2025,
+    "units": null,
+    "developer": "Southwest Value Partners",
+    "amenities": [],
+    "price_note": null,
+    "summary": "The Everett is the rental twin to The Emory in the Nashville Yards district, completed in 2025.",
+    "sources": [
+      "https://www.skyscrapercenter.com/building/everett/49201",
+      "https://www.nashvilleyards.com/wp-content/uploads/2024/11/The-Emory-For-Sale-Nashville-Yards-Press-Release-10.31.24.pdf",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "The Place at Fifth + Broadway",
+    "slug": "the-place-at-fifth-and-broadway",
+    "tenure": null,
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": null,
+    "floors": 34,
+    "height_ft": 415,
+    "year_completed": 2020,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "This 2020 residential tower is part of the Fifth + Broadway complex, which has shops and a food hall at street level.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "Conrad Hotel and Residences (1600 West End)",
+    "slug": "conrad-residences-1600-west-end",
+    "tenure": "hotel residences",
+    "status": "completed",
+    "neighborhood": "Midtown/West End",
+    "address": "1600 West End Avenue",
+    "floors": 34,
+    "height_ft": 404,
+    "year_completed": 2022,
+    "units": 220,
+    "developer": null,
+    "amenities": [
+      "on-site hotel"
+    ],
+    "price_note": null,
+    "summary": "This West End tower has about 220 condominiums above a 14-floor hotel.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "Viridian",
+    "slug": "viridian",
+    "tenure": "condo",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": "415 Church Street",
+    "floors": 31,
+    "height_ft": 378,
+    "year_completed": 2006,
+    "units": null,
+    "developer": "Novare Group",
+    "amenities": [],
+    "price_note": null,
+    "summary": "Viridian is a Novare Group condo tower at 415 Church Street that finished in 2006. It is the tallest building Nashville completed in that decade.",
+    "sources": [
+      "https://www.skyscrapercenter.com/building/viridian/19296",
+      "https://www.highrises.com/buildings/nashville_tn",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "805 Lea",
+    "slug": "805-lea",
+    "tenure": null,
+    "status": "completed",
+    "neighborhood": "SoBro",
+    "address": "805 Lea Avenue",
+    "floors": 31,
+    "height_ft": 370,
+    "year_completed": 2021,
+    "units": 354,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "805 Lea is a 31-story SoBro residential tower that opened in 2021 with about 350 units.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "Pullman at Gulch Union",
+    "slug": "pullman-at-gulch-union",
+    "tenure": null,
+    "status": "completed",
+    "neighborhood": "The Gulch",
+    "address": "1204 Demonbreun Street",
+    "floors": 31,
+    "height_ft": 348,
+    "year_completed": 2024,
+    "units": 300,
+    "developer": "Endeavor Real Estate Group; Granite Properties",
+    "amenities": [],
+    "price_note": null,
+    "summary": "Pullman is the residential tower of the Gulch Union complex. HKS designed it, Turner built it, and it was completed in 2024.",
+    "sources": [
+      "https://www.skyscrapercenter.com/building/pullman-at-gulch-union/48228",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "SoBro (205 Demonbreun)",
+    "slug": "sobro-205-demonbreun",
+    "tenure": null,
+    "status": "completed",
+    "neighborhood": "SoBro",
+    "address": "205 Demonbreun Street",
+    "floors": 32,
+    "height_ft": 345,
+    "year_completed": 2016,
+    "units": 313,
+    "developer": "Giarratana Development; Magellan Development Group; Wanxiang America Real Estate Group",
+    "amenities": [],
+    "price_note": null,
+    "summary": "This 32-story residential tower on Demonbreun Street was developed by a group that included Giarratana and finished in 2016. It is also listed under a Placemaker Premier name.",
+    "sources": [
+      "https://www.skyscrapercenter.com/building/sobro/17165",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Albion Music Row",
+    "slug": "albion-music-row",
+    "tenure": null,
+    "status": "completed",
+    "neighborhood": "Music Row/Midtown",
+    "address": "14th Avenue South & McGavock Street",
+    "floors": 29,
+    "height_ft": 350,
+    "year_completed": 2026,
+    "units": 458,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "Albion is a 29-story residential tower with about 460 units in the Midtown and Music Row area, completed in 2026.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "Modera McGavock",
+    "slug": "modera-mcgavock",
+    "tenure": null,
+    "status": "completed",
+    "neighborhood": "The Gulch",
+    "address": null,
+    "floors": 29,
+    "height_ft": 325,
+    "year_completed": 2025,
+    "units": 396,
+    "developer": null,
+    "amenities": [
+      "ground-floor retail (about 12,000 sq ft)"
+    ],
+    "price_note": null,
+    "summary": "Modera McGavock is a 2025 Gulch tower with nearly 400 homes above street-level retail.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "Olive at Peabody Union",
+    "slug": "olive-at-peabody-union",
+    "tenure": null,
+    "status": "completed",
+    "neighborhood": "SoBro",
+    "address": "30 Peabody Street",
+    "floors": 27,
+    "height_ft": 325,
+    "year_completed": 2025,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "Olive is the residential high-rise in SoBro's Peabody Union development, completed in 2025.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "ICON in the Gulch",
+    "slug": "icon-in-the-gulch",
+    "tenure": "condo",
+    "status": "completed",
+    "neighborhood": "The Gulch",
+    "address": "600 12th Avenue South",
+    "floors": 22,
+    "height_ft": 279,
+    "year_completed": 2008,
+    "units": 424,
+    "developer": null,
+    "amenities": [
+      "two pools",
+      "two fitness centers",
+      "concierge",
+      "two-story clubroom",
+      "resident parking garage",
+      "street-level retail"
+    ],
+    "price_note": "For-sale listings shown from about $399K (1-bed, ~616 sq ft) to about $1.08M (2-bed), averaging ~$503/sq ft, as viewed Dec 2026 (listing aggregator; listings undated)",
+    "summary": "ICON is a large Gulch condo tower with more than 400 homes over a retail base and a parking garage, with two pools and two fitness centers.",
+    "sources": [
+      "https://highrises.com/buildings/nashville_tn/icon-in-the-gulch_600-12th-ave-s_1698"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "Twelve Twelve",
+    "slug": "twelve-twelve",
+    "tenure": "condo",
+    "status": "completed",
+    "neighborhood": "The Gulch",
+    "address": "1212 Laurel Street",
+    "floors": 23,
+    "height_ft": 270,
+    "year_completed": 2014,
+    "units": 286,
+    "developer": "Stiles; Hensler Development Group",
+    "amenities": [],
+    "price_note": null,
+    "summary": "Twelve Twelve is a 23-story condominium tower on Laurel Street that finished in 2014. Hastings Architecture designed it.",
+    "sources": [
+      "https://www.skyscrapercenter.com/building/twelve-twelve/20760",
+      "https://www.highrises.com/buildings/nashville_tn?page=2"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "The Cumberland",
+    "slug": "the-cumberland",
+    "tenure": "condo",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": null,
+    "floors": 23,
+    "height_ft": 236,
+    "year_completed": 1999,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "The Cumberland is a 23-story downtown condominium building completed in 1999, one of the older towers on this list.",
+    "sources": [
+      "https://www.highrises.com/buildings/nashville_tn?page=2"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "Adelicia",
+    "slug": "adelicia",
+    "tenure": null,
+    "status": "completed",
+    "neighborhood": "Midtown",
+    "address": null,
+    "floors": 18,
+    "height_ft": 230,
+    "year_completed": 2009,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "Adelicia is an 18-story Midtown residential building completed in 2009.",
+    "sources": [
+      "https://www.highrises.com/buildings/nashville_tn?page=2"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "Terrazzo",
+    "slug": "terrazzo",
+    "tenure": "condo",
+    "status": "completed",
+    "neighborhood": "The Gulch",
+    "address": null,
+    "floors": 14,
+    "height_ft": 178,
+    "year_completed": 2009,
+    "units": 109,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "Terrazzo is a 14-story Gulch condo building with about 110 homes, completed in 2009.",
+    "sources": [
+      "https://www.highrises.com/buildings/nashville_tn?page=2",
+      "https://www.weichert.com/136264099/"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "The Residences at The Nashville EDITION",
+    "slug": "residences-at-nashville-edition",
+    "tenure": "hotel residences",
+    "status": "under construction",
+    "neighborhood": "The Gulch",
+    "address": null,
+    "floors": 28,
+    "height_ft": 355,
+    "year_completed": 2028,
+    "units": 84,
+    "developer": "Tidal Real Estate Partners with Left Lane Development (Marriott International brand partner)",
+    "amenities": [
+      "residents-only gym",
+      "sports simulator",
+      "outdoor terrace",
+      "game and screening room",
+      "private dining room with catering kitchen",
+      "24-hour concierge and security",
+      "hotel pool and spa"
+    ],
+    "price_note": null,
+    "summary": "This Gulch tower will place 84 branded condominiums on the top 15 floors above a 261-room EDITION hotel. Groundbreaking was celebrated in early 2026 and the opening is targeted for 2028.",
+    "sources": [
+      "https://hospitalitydesign.com/news/the-nashville-edition-hotel-residences/188290",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville",
+      "https://therealdeal.com/national/nashville/2026/03/11/dac-developments-closes-on-nashville-site-for-53-story-tower"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Pendry Hotel and Residences Nashville",
+    "slug": "pendry-residences-nashville",
+    "tenure": "hotel residences",
+    "status": "unverified",
+    "neighborhood": "Not yet confirmed",
+    "address": null,
+    "floors": 30,
+    "height_ft": 388,
+    "year_completed": 2027,
+    "units": null,
+    "developer": "SomeraRoad",
+    "amenities": [],
+    "price_note": null,
+    "summary": "This 30-story hotel-and-residence tower began full-scale construction in mid-2025, according to Wikipedia. The Real Deal names SomeraRoad as the developer. Its exact site was not confirmed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville",
+      "https://therealdeal.com/national/nashville/2026/03/11/dac-developments-closes-on-nashville-site-for-53-story-tower"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "Ray Nashville",
+    "slug": "ray-nashville",
+    "tenure": null,
+    "status": "under construction",
+    "neighborhood": "Pie Town (SoBro/Gulch edge)",
+    "address": "601 Lafayette Street",
+    "floors": 32,
+    "height_ft": 360,
+    "year_completed": 2027,
+    "units": 411,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "Ray Nashville is a topped-out mixed-use tower on Lafayette Street with about 410 homes, due in 2027.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "The Motley, Tower One",
+    "slug": "the-motley-tower-one",
+    "tenure": null,
+    "status": "under construction",
+    "neighborhood": "Midtown",
+    "address": "1401 Church Street",
+    "floors": 26,
+    "height_ft": 300,
+    "year_completed": 2027,
+    "units": 326,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "This is the first and only topped-out tower of a planned multi-tower development on a former dairy site in Midtown, with about 330 units due in 2027. The second and third towers are still proposals.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "Voce",
+    "slug": "voce-1717-hayes",
+    "tenure": "condo",
+    "status": "under construction",
+    "neighborhood": "Midtown",
+    "address": "1717 Hayes Street",
+    "floors": 25,
+    "height_ft": 303,
+    "year_completed": 2027,
+    "units": 194,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "Voce is a Midtown condo tower that also includes about 60,000 sq ft of offices. In early 2026 it secured $130 million in construction financing.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville",
+      "https://therealdeal.com/national/nashville/2026/03/11/dac-developments-closes-on-nashville-site-for-53-story-tower"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "The Residences at The St. Regis Nashville",
+    "slug": "st-regis-residences-nashville",
+    "tenure": "hotel residences",
+    "status": "proposed",
+    "neighborhood": "Downtown (near Music City Center)",
+    "address": "805 Demonbreun Street",
+    "floors": null,
+    "height_ft": null,
+    "year_completed": null,
+    "units": null,
+    "developer": "Turnberry",
+    "amenities": [],
+    "price_note": null,
+    "summary": "Turnberry plans a St. Regis hotel with branded condos above it, on a site beside the JW Marriott, designed by Morris Adjmi. Published floor and residence counts differ, so we haven't listed them yet.",
+    "sources": [
+      "https://www.turnberry.com/projects/The-Residences-at-St.-Regis-Nashville",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "DAC Developments tower at 319 Peabody Street",
+    "slug": "dac-tower-319-peabody",
+    "tenure": "hotel residences",
+    "status": "proposed",
+    "neighborhood": "SoBro",
+    "address": "319 Peabody Street and 504 Fourth Avenue South",
+    "floors": 53,
+    "height_ft": 636,
+    "year_completed": null,
+    "units": 104,
+    "developer": "DAC Developments",
+    "amenities": [
+      "five-level podium with meeting and event space",
+      "ground-floor retail (about 11,000 sq ft)",
+      "parking (about 400 spaces)"
+    ],
+    "price_note": null,
+    "summary": "Chicago-based DAC closed on this SoBro site in March 2026. It plans a 53-story tower with a 405-room hotel and about 100 condos, and has not yet announced a brand. If built, it would pass the AT&T Building in height.",
+    "sources": [
+      "https://therealdeal.com/national/nashville/2026/03/11/dac-developments-closes-on-nashville-site-for-53-story-tower",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-10"
+  }
+]
