@@ -1,0 +1,39 @@
+# Nashville High site settings.
+# Fill in the IDs below as you get approved for each program. Anything left
+# empty is simply not shown, so the site never shows a broken or fake link.
+
+title: Nashville High
+tagline: Rooftops, skyline views and high-rise living in Music City
+base_url: https://nashvillehigh.com
+language: en-US
+
+# Public contact address shown on the About and Advertise pages.
+# Set up free forwarding for this address at GoDaddy (or ImprovMX) before launch.
+contact_email: hello@nashvillehigh.com
+
+# Analytics. Mediavine Journey requires Google Analytics 4.
+ga4_id: ""                 # e.g. G-XXXXXXXXXX
+cloudflare_beacon_token: "" # optional, cookie-free analytics
+
+# Display ads. Paste the network's site ID once approved.
+adsense_client: ""          # e.g. ca-pub-1234567890 (interim, before Journey)
+# Paste the exact <script> tag your ad network gives you (e.g. Journey by
+# Mediavine). When set, it replaces AdSense.
+ad_head_snippet: ""
+
+# Affiliate link templates. {q} is replaced with a URL-encoded search query.
+# Leave empty to link straight to the official site instead.
+affiliate:
+  hotels: ""   # e.g. Expedia/Booking/Stay22 search URL with your affiliate ID and {q}
+  tours: ""    # e.g. https://www.getyourguide.com/s/?q={q}&partner_id=YOURID
+  tours_alt: "" # e.g. Viator search URL with your pid/mcid and {q}
+  pool_passes: "" # e.g. ResortPass partner link with {q}
+
+# Paid placements. Each sponsor renders as a clearly labeled block
+# with rel="sponsored". Leave the list empty when there are none.
+sponsors:
+  high_rises: []   # [{name: "...", url: "https://...", blurb: "..."}]
+  rooftops: []
+
+# Footer note that the domain is open to offers (keeps a sale option alive).
+open_to_offers: true
