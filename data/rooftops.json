@@ -1,0 +1,987 @@
+[
+  {
+    "name": "COA Rooftop",
+    "slug": "coa-rooftop-canopy-gulch",
+    "status": "open",
+    "status_note": "New in 2026: opened to the public on March 6, 2026",
+    "type": "rooftop restaurant",
+    "host_building": "Canopy by Hilton (Gulch)",
+    "neighborhood": "The Gulch",
+    "address": "Corner of Division St and Overton St, Nashville, TN",
+    "floor_or_height": null,
+    "views": [
+      "skyline"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [
+      "brunch",
+      "dinner"
+    ],
+    "website": null,
+    "summary": "A Tulum-themed rooftop on top of the Canopy hotel in the Gulch, serving Mexican food and agave cocktails with city views. It has both indoor and outdoor bars, and serves brunch on weekends.",
+    "sources": [
+      "https://nashvillelifestyles.com/dining/food-and-drink/coa-hosts-grand-opening-in-the-gulch-on-friday-march-6/",
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Butterfly at W Nashville",
+    "slug": "butterfly-w-nashville",
+    "status": "open",
+    "status_note": "Relaunched in spring 2026 after José Andrés Group took over the hotel's restaurants and bars",
+    "type": "hotel rooftop bar",
+    "host_building": "W Nashville",
+    "neighborhood": "The Gulch",
+    "address": null,
+    "floor_or_height": null,
+    "views": [
+      "skyline"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "The W's rooftop bar, redone in 2026 by José Andrés' group as a bright, colorful, photo-friendly space looking out over the skyline.",
+    "sources": [
+      "https://www.wsmv.com/2026/04/10/w-hotel-nashville-debuts-three-new-dining-spaces-led-by-jos-andrs-group/",
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Harriet's Rooftop",
+    "slug": "harriets-rooftop-1-hotel",
+    "status": "open",
+    "status_note": "Closed Mondays, and closed December 24-25. Hosting a New Year's Eve party",
+    "type": "hotel rooftop bar",
+    "host_building": "1 Hotel Nashville",
+    "neighborhood": "Downtown",
+    "address": "710 Demonbreun St, Nashville, TN 37203",
+    "floor_or_height": "19th floor",
+    "views": [
+      "skyline"
+    ],
+    "winter": null,
+    "reservations": "accepted",
+    "age_policy": "21+",
+    "pool": null,
+    "dress_code": null,
+    "good_for": [
+      "groups"
+    ],
+    "website": "https://www.1hotels.com/nashville/taste/harriets-rooftop",
+    "summary": "A 21-and-up bar on the 19th floor of the 1 Hotel with wide skyline views. Expect DJs on weekend and theme nights, a midweek happy hour, and VIP tables you can book ahead.",
+    "sources": [
+      "https://www.1hotels.com/nashville/taste/harriets-rooftop",
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Elevate Rooftop Lounge at The Nash",
+    "slug": "elevate-rooftop-the-nash",
+    "status": "open",
+    "status_note": "This is the former Bobby Hotel rooftop; the hotel became The Nash (Opal Collection) in early 2026. Its winter Elevate Lodge, with private igloos, opened November 27, 2026",
+    "type": "hotel rooftop bar",
+    "host_building": "The Nash, Opal Collection (formerly Bobby Hotel)",
+    "neighborhood": "Downtown",
+    "address": "230 4th Ave N, Nashville, TN 37219",
+    "floor_or_height": "6 stories up",
+    "views": [
+      "skyline"
+    ],
+    "winter": "partially covered",
+    "reservations": null,
+    "age_policy": null,
+    "pool": "Rooftop pool; ask the hotel about access",
+    "dress_code": null,
+    "good_for": [
+      "pool day"
+    ],
+    "website": "https://www.opalcollection.com/the-nash/",
+    "summary": "The old Bobby Hotel roof, now under The Nash name, still built around its vintage 1956 Scenicruiser bus, with a pool and city views. In winter it becomes a lodge with seven clear private igloos and a fireplace.",
+    "sources": [
+      "https://www.opalcollection.com/the-nash/",
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville",
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Rare Bird",
+    "slug": "rare-bird-noelle",
+    "status": "open",
+    "status_note": null,
+    "type": "hotel rooftop bar",
+    "host_building": "Noelle",
+    "neighborhood": "Downtown",
+    "address": "200 4th Ave N, Nashville, TN 37219",
+    "floor_or_height": "top floor",
+    "views": [
+      "Cumberland River",
+      "Nissan Stadium",
+      "pedestrian bridge"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "A stylish, tropical-feeling bar on the Noelle's top floor, with fireplaces and a DJ booth. Its views run east toward the river, the stadium and the pedestrian bridge.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville",
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "L27 Rooftop Lounge",
+    "slug": "l27-rooftop-westin",
+    "status": "open",
+    "status_note": null,
+    "type": "hotel rooftop bar",
+    "host_building": "The Westin Nashville",
+    "neighborhood": "SoBro",
+    "address": "807 Clark Pl, Nashville, TN 37203",
+    "floor_or_height": "27th floor",
+    "views": [
+      "skyline"
+    ],
+    "winter": "partially covered",
+    "reservations": null,
+    "age_policy": null,
+    "pool": "Rooftop pool and pool lounge; ask the hotel about access",
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "One of the highest hotel bars in town, 27 floors up at the Westin, with a glass-sided pool and both indoor and patio seating overlooking downtown.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/",
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Denim",
+    "slug": "denim-the-joseph",
+    "status": "open",
+    "status_note": "Reported closed with a spring 2026 reopening planned; the hotel's own site listed regular daily hours as of October 2026",
+    "type": "hotel rooftop bar",
+    "host_building": "The Joseph, a Luxury Collection Hotel",
+    "neighborhood": "SoBro",
+    "address": "401 Korean Veterans Blvd, Nashville, TN 37203",
+    "floor_or_height": "21st floor",
+    "views": [
+      "skyline",
+      "Cumberland River"
+    ],
+    "winter": "partially covered",
+    "reservations": "accepted",
+    "age_policy": null,
+    "pool": "Pool deck; reports differ on whether non-guests can use it, and cabanas have been sold through ResortPass",
+    "dress_code": "Smart casual",
+    "good_for": [
+      "pool day"
+    ],
+    "website": "https://www.marriott.com/en-us/hotels/bnalj-the-joseph-a-luxury-collection-hotel-nashville/dining",
+    "summary": "A poolside bar 21 stories above SoBro at The Joseph, with indoor and outdoor seating and broad skyline views. Tables can be booked online, and the dress code is smart casual.",
+    "sources": [
+      "https://www.marriott.com/en-us/hotels/bnalj-the-joseph-a-luxury-collection-hotel-nashville/dining",
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Rivière Rooftop",
+    "slug": "riviere-rooftop-four-seasons",
+    "status": "seasonal",
+    "status_note": "Seasonal: it reopens each spring (the 2025 season began April 23), and we couldn't confirm winter 2026-27 hours",
+    "type": "hotel rooftop restaurant",
+    "host_building": "Four Seasons Hotel Nashville",
+    "neighborhood": "SoBro",
+    "address": "100 Demonbreun St, Nashville, TN 37201",
+    "floor_or_height": "7th floor",
+    "views": [
+      "Cumberland River",
+      "skyline"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": "Infinity pool for hotel guests; a limited number of daily pool passes were sold to locals in 2025",
+    "dress_code": null,
+    "good_for": [
+      "pool day",
+      "dinner"
+    ],
+    "website": null,
+    "summary": "A warm-weather restaurant and bar on the Four Seasons' seventh-floor pool deck, looking over the riverfront. It serves lunch and dinner, and has had entertainment on weekends.",
+    "sources": [
+      "https://press.fourseasons.com/nashville/hotel-news/2025/riviere-rooftop-seasonal-opening/",
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "White Limozeen",
+    "slug": "white-limozeen-graduate",
+    "status": "open",
+    "status_note": null,
+    "type": "hotel rooftop bar",
+    "host_building": "Graduate by Hilton Nashville",
+    "neighborhood": "Midtown",
+    "address": "101 20th Ave N, Nashville, TN 37203",
+    "floor_or_height": null,
+    "views": [
+      "skyline"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": "Rooftop pool; ask the hotel about access",
+    "dress_code": null,
+    "good_for": [
+      "brunch",
+      "dinner"
+    ],
+    "website": "https://www.hilton.com/en/hotels/bnagngu-graduate-nashville/dining/",
+    "summary": "A Dolly Parton-themed rooftop at the Graduate in Midtown, with a pool and all-around city views. It serves lunch and dinner daily, plus brunch on weekends.",
+    "sources": [
+      "https://www.hilton.com/en/hotels/bnagngu-graduate-nashville/dining/",
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/",
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "The Pool Club at Virgin Hotels Nashville",
+    "slug": "pool-club-virgin-hotels",
+    "status": "open",
+    "status_note": null,
+    "type": "rooftop pool",
+    "host_building": "Virgin Hotels Nashville",
+    "neighborhood": "Music Row",
+    "address": "1 Music Square W, Nashville, TN 37203",
+    "floor_or_height": null,
+    "views": [
+      "Music Row"
+    ],
+    "winter": null,
+    "reservations": "accepted",
+    "age_policy": null,
+    "pool": "Rooftop pool; cabanas can be reserved",
+    "dress_code": null,
+    "good_for": [
+      "pool day"
+    ],
+    "website": null,
+    "summary": "A rooftop pool deck at the Virgin hotel on Music Row, with loungers, cabanas you can reserve, DJ sets, and shareable punch bowls.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/",
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Oasis Rooftop at Friends in Low Places",
+    "slug": "oasis-rooftop-friends-in-low-places",
+    "status": "open",
+    "status_note": null,
+    "type": "honky-tonk rooftop",
+    "host_building": "Friends in Low Places",
+    "neighborhood": "Lower Broadway",
+    "address": null,
+    "floor_or_height": null,
+    "views": [
+      "skyline",
+      "Batman Building"
+    ],
+    "winter": "enclosed/heated",
+    "reservations": null,
+    "age_policy": "21+",
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "The 21-and-up rooftop at the Friends in Low Places honky-tonk on Broadway, with a view of the Batman Building.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://nashvilleguru.com/13943/new-years-eve-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "The Twelve Thirty Club",
+    "slug": "twelve-thirty-club",
+    "status": "open",
+    "status_note": null,
+    "type": "rooftop restaurant",
+    "host_building": null,
+    "neighborhood": "Downtown",
+    "address": null,
+    "floor_or_height": null,
+    "views": [
+      "skyline"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [
+      "brunch"
+    ],
+    "website": null,
+    "summary": "A downtown restaurant and bar with a rooftop and downtown views, known for its weekend brunch on Saturdays and Sundays.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "lou/na",
+    "slug": "lou-na-grand-hyatt",
+    "status": "open",
+    "status_note": null,
+    "type": "hotel rooftop bar",
+    "host_building": "Grand Hyatt Nashville",
+    "neighborhood": "Downtown",
+    "address": "1000 Broadway, Nashville, TN 37203",
+    "floor_or_height": "25th floor",
+    "views": [
+      "skyline",
+      "Gulch"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [
+      "live music"
+    ],
+    "website": null,
+    "summary": "A 25th-floor bar at the Grand Hyatt with patio seating, fire pits, private cabanas and live music, looking over the Gulch and the skyline.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Tall Tales Rooftop",
+    "slug": "tall-tales-rooftop-waymores",
+    "status": "open",
+    "status_note": null,
+    "type": "hotel rooftop bar",
+    "host_building": "Waymore's Guest House",
+    "neighborhood": "East Nashville",
+    "address": null,
+    "floor_or_height": null,
+    "views": [
+      "skyline"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "An East Nashville rooftop at Waymore's Guest House with wide views back toward downtown, drink specials, and alcohol-free cocktails on the menu.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "Heirloom Rooftop",
+    "slug": "heirloom-rooftop-holston-house",
+    "status": "unverified",
+    "status_note": "Conflict: Nashville Guru's Sept 2026 roundup lists it, but its Nashville Guru business listing says temporarily closed",
+    "type": "hotel rooftop bar",
+    "host_building": "Holston House Nashville",
+    "neighborhood": "Downtown",
+    "address": "118 7th Ave N, Nashville, TN 37203",
+    "floor_or_height": "top floor",
+    "views": [
+      "skyline"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": "pool on the roof; access policy not verified",
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "The top-floor bar and pool deck at Holston House, offering panoramic downtown views and an afternoon tea service that requires booking ahead.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://nashvilleguru.com/businesses/heirloom-rooftop"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Moxy Rooftop Downtown",
+    "slug": "moxy-rooftop-downtown",
+    "status": "open",
+    "status_note": null,
+    "type": "hotel rooftop bar",
+    "host_building": "Moxy Nashville Downtown",
+    "neighborhood": "Lower Broadway",
+    "address": null,
+    "floor_or_height": "5th floor",
+    "views": [
+      "skyline"
+    ],
+    "winter": "partially covered",
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "A fifth-floor hotel rooftop near Broadway with skyline views and a large indoor area if the weather turns.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "L.A. Jackson",
+    "slug": "la-jackson-thompson",
+    "status": "open",
+    "status_note": null,
+    "type": "hotel rooftop bar",
+    "host_building": "Thompson Nashville",
+    "neighborhood": "The Gulch",
+    "address": "401 11th Ave S, Nashville, TN 37203",
+    "floor_or_height": null,
+    "views": [
+      "skyline"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "The Thompson's rooftop terrace in the Gulch, a laid-back spot for frozen and shareable cocktails with views across the city.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville",
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Fogg Street Lawn Club",
+    "slug": "fogg-street-lawn-club",
+    "status": "open",
+    "status_note": null,
+    "type": "rooftop lounge",
+    "host_building": null,
+    "neighborhood": "SoBro",
+    "address": null,
+    "floor_or_height": null,
+    "views": [],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "A SoBro club-style restaurant and bar whose rooftop has a lawn for bowling.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "The Hampton Social",
+    "slug": "hampton-social-nashville",
+    "status": "open",
+    "status_note": null,
+    "type": "rooftop restaurant",
+    "host_building": null,
+    "neighborhood": "SoBro",
+    "address": null,
+    "floor_or_height": null,
+    "views": [
+      "skyline"
+    ],
+    "winter": "enclosed/heated",
+    "reservations": null,
+    "age_policy": "21+",
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "A SoBro restaurant whose rooftop is for guests 21 and over and looks out on the skyline.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://www.therooftopguide.com/nashville/rooftop-new-years-eve-nashville.html",
+      "https://nashvilleguru.com/13943/new-years-eve-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Sirocco",
+    "slug": "sirocco-east-nashville",
+    "status": "open",
+    "status_note": null,
+    "type": "rooftop bar",
+    "host_building": null,
+    "neighborhood": "East Nashville",
+    "address": null,
+    "floor_or_height": null,
+    "views": [
+      "Five Points"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "An East Nashville rooftop looking down over the Five Points area.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "The Henry",
+    "slug": "the-henry-12-south",
+    "status": "open",
+    "status_note": null,
+    "type": "rooftop restaurant",
+    "host_building": null,
+    "neighborhood": "12 South",
+    "address": null,
+    "floor_or_height": null,
+    "views": [],
+    "winter": null,
+    "reservations": "accepted",
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [
+      "dinner"
+    ],
+    "website": null,
+    "summary": "A 12 South restaurant with a rooftop patio that you can reserve.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "Luke's 32 Bridge",
+    "slug": "lukes-32-bridge",
+    "status": "open",
+    "status_note": null,
+    "type": "honky-tonk rooftop",
+    "host_building": "Luke's 32 Bridge Food + Drink",
+    "neighborhood": "Lower Broadway",
+    "address": "301 Broadway, Nashville, TN 37201",
+    "floor_or_height": "top of six levels",
+    "views": [
+      "Broadway"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [
+      "live music"
+    ],
+    "website": null,
+    "summary": "A six-level Broadway venue with eight bars and four stages, plus a rooftop that has included a sushi bar overlooking Broadway.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/",
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Tootsie's Orchid Lounge Rooftop",
+    "slug": "tootsies-orchid-lounge-rooftop",
+    "status": "open",
+    "status_note": null,
+    "type": "honky-tonk rooftop",
+    "host_building": "Tootsie's Orchid Lounge",
+    "neighborhood": "Lower Broadway",
+    "address": "422 Broadway, Nashville, TN",
+    "floor_or_height": "3rd-floor rooftop",
+    "views": [
+      "Broadway"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [
+      "live music"
+    ],
+    "website": null,
+    "summary": "The rooftop patio on top of the purple Tootsie's building, with live music most nights and a view down Broadway.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/",
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "The Lookout at Ole Red",
+    "slug": "the-lookout-ole-red",
+    "status": "open",
+    "status_note": null,
+    "type": "honky-tonk rooftop",
+    "host_building": "Ole Red",
+    "neighborhood": "Lower Broadway",
+    "address": "300 Broadway, Nashville, TN 37201",
+    "floor_or_height": null,
+    "views": [],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [
+      "live music"
+    ],
+    "website": null,
+    "summary": "Blake Shelton's Ole Red has a rooftop bar called The Lookout, with live music from local artists.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/",
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Jason Aldean's Kitchen + Rooftop Bar",
+    "slug": "jason-aldeans-rooftop",
+    "status": "open",
+    "status_note": null,
+    "type": "honky-tonk rooftop",
+    "host_building": "Jason Aldean's Kitchen + Rooftop Bar",
+    "neighborhood": "Lower Broadway",
+    "address": "307 Broadway, Nashville, TN",
+    "floor_or_height": null,
+    "views": [],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "Jason Aldean's multi-level Broadway bar, topped by a rooftop with a VIP section that groups can ask about booking.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Tin Roof Broadway",
+    "slug": "tin-roof-broadway",
+    "status": "open",
+    "status_note": null,
+    "type": "honky-tonk rooftop",
+    "host_building": "Tin Roof Broadway",
+    "neighborhood": "Lower Broadway",
+    "address": null,
+    "floor_or_height": null,
+    "views": [
+      "skyline"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "Said to be Broadway's smallest rooftop, though it still has big views of the city.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    ],
+    "last_verified": "2026-12-10",
+    "needs_review": true
+  },
+  {
+    "name": "Lainey Wilson's Bell Bottoms Up",
+    "slug": "bell-bottoms-up-lainey-wilson",
+    "status": "unverified",
+    "status_note": "Opened May 2024 in the former FGL House (grand opening Sept 17, 2024); no 2025-2026 status source read",
+    "type": "honky-tonk rooftop",
+    "host_building": "Bell Bottoms Up (former FGL House building)",
+    "neighborhood": "Downtown",
+    "address": null,
+    "floor_or_height": "rooftop of a 3-story building",
+    "views": [],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [
+      "dancing",
+      "live music"
+    ],
+    "website": null,
+    "summary": "Lainey Wilson's three-story bar in the old FGL House space. Its rooftop has a '70s Western disco look, with a dance floor, a stage, and frozen daiquiris.",
+    "sources": [
+      "https://musicrow.com/2024/09/lainey-wilson-celebrates-bell-bottoms-up-grand-opening/",
+      "https://www.aol.com/florida-georgia-line-among-first-175315556.html"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "FGL House",
+    "slug": "fgl-house",
+    "status": "closed",
+    "status_note": "Closure confirmed May 6, 2024; space became Lainey Wilson's Bell Bottoms Up",
+    "type": "honky-tonk rooftop",
+    "host_building": "FGL House",
+    "neighborhood": "Downtown",
+    "address": null,
+    "floor_or_height": null,
+    "views": [],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "Florida Georgia Line's four-story bar and restaurant, which had a rooftop, is permanently closed. Do not list it.",
+    "sources": [
+      "https://www.aol.com/florida-georgia-line-among-first-175315556.html",
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "AVA Rooftop",
+    "slug": "ava-rooftop-nashville-live",
+    "status": "closed",
+    "status_note": "Nashville Guru lists it as permanently closed (no date given)",
+    "type": "rooftop bar",
+    "host_building": "Nashville Live!",
+    "neighborhood": "Downtown",
+    "address": "128 2nd Ave N, Nashville, TN 37201",
+    "floor_or_height": null,
+    "views": [],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "A rooftop bar at Nashville Live! on 2nd Avenue, at the same address as the former George Jones rooftop. It is permanently closed. Do not list it.",
+    "sources": [
+      "https://nashvilleguru.com/businesses/ava-rooftop"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "The George Jones Rooftop Bar",
+    "slug": "george-jones-rooftop",
+    "status": "closed",
+    "status_note": "Nashville Guru reported it closed until further notice in 2021; the address was later listed as AVA Rooftop, now permanently closed",
+    "type": "rooftop bar",
+    "host_building": "The George Jones museum building",
+    "neighborhood": "Downtown",
+    "address": "128 2nd Ave N, Nashville, TN 37201",
+    "floor_or_height": "top of the museum building",
+    "views": [
+      "Cumberland River",
+      "Nissan Stadium"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "The former rooftop bar on top of the George Jones museum is closed, and its address later belonged to AVA Rooftop, which has also closed. Do not list it.",
+    "sources": [
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/",
+      "https://nashvilleguru.com/businesses/ava-rooftop"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Acme Feed & Seed",
+    "slug": "acme-feed-and-seed",
+    "status": "open",
+    "status_note": "Listed as hosting a New Year's Eve 2026 party with rooftop igloos. In Aug 2026 the owners warned it could close without property-tax relief, so check before you go",
+    "type": "honky-tonk rooftop",
+    "host_building": "Acme Feed & Seed",
+    "neighborhood": "Lower Broadway",
+    "address": "101 Broadway, Nashville, TN 37201",
+    "floor_or_height": "4th floor",
+    "views": [
+      "Cumberland River",
+      "Broadway"
+    ],
+    "winter": "partially covered",
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "A historic riverfront building at the foot of Broadway, with three indoor floors and a fourth-floor rooftop looking over the river.",
+    "sources": [
+      "https://www.wsmv.com/2026/09/01/acme-feed-seed-has-first-appeal-after-nearly-400-tax-rate-hike/",
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville",
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/",
+      "https://www.therooftopguide.com/nashville/rooftop-new-years-eve-nashville.html"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Nashville Underground",
+    "slug": "nashville-underground",
+    "status": "unverified",
+    "status_note": "Only a 2020 guide (updated 2024) read; no 2025-2026 status source found within budget",
+    "type": "honky-tonk rooftop",
+    "host_building": "Nashville Underground",
+    "neighborhood": "Lower Broadway",
+    "address": "105 Broadway, Nashville, TN",
+    "floor_or_height": null,
+    "views": [],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [
+      "dancing"
+    ],
+    "website": null,
+    "summary": "A multi-level Broadway bar whose rooftop has had real grass, cornhole, and a dance floor.",
+    "sources": [
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Kid Rock's Big Honky Tonk & Steakhouse",
+    "slug": "kid-rocks-honky-tonk",
+    "status": "unverified",
+    "status_note": "Only a 2020 guide (updated 2024) read; no 2025-2026 status source found within budget",
+    "type": "honky-tonk rooftop",
+    "host_building": "Kid Rock's",
+    "neighborhood": "Lower Broadway",
+    "address": "221 Broadway, Nashville, TN",
+    "floor_or_height": "top of four levels",
+    "views": [],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [
+      "live music"
+    ],
+    "website": null,
+    "summary": "A four-level Broadway honky-tonk and steakhouse with several stages and a rooftop on the top level.",
+    "sources": [
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Dierks Bentley's Whiskey Row",
+    "slug": "dierks-bentleys-whiskey-row",
+    "status": "unverified",
+    "status_note": "Only a 2020 guide (updated 2024) read; no 2025-2026 status source found within budget; winter info dates from that guide",
+    "type": "honky-tonk rooftop",
+    "host_building": "Whiskey Row",
+    "neighborhood": "Lower Broadway",
+    "address": "400 Broadway, Nashville, TN",
+    "floor_or_height": null,
+    "views": [
+      "Batman Building"
+    ],
+    "winter": "enclosed/heated",
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [],
+    "website": null,
+    "summary": "A Broadway bar whose rooftop faces the Batman Building and has had a covered section with heaters for year-round use.",
+    "sources": [
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/"
+    ],
+    "last_verified": "2026-12-10"
+  },
+  {
+    "name": "Zeppelin",
+    "slug": "zeppelin-nashville",
+    "status": "unverified",
+    "status_note": "Only one undated guide read; status not confirmed",
+    "type": "rooftop bar",
+    "host_building": null,
+    "neighborhood": "Downtown",
+    "address": "505 3rd Ave N, Nashville, TN 37201",
+    "floor_or_height": "7th floor",
+    "views": [
+      "Cumberland River",
+      "Nissan Stadium",
+      "skyline"
+    ],
+    "winter": null,
+    "reservations": null,
+    "age_policy": null,
+    "pool": null,
+    "dress_code": null,
+    "good_for": [
+      "brunch"
+    ],
+    "website": null,
+    "summary": "A seventh-floor open-air patio downtown, with river and stadium views, Sunday brunch, and DJs on many weekends.",
+    "sources": [
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville"
+    ],
+    "last_verified": "2026-12-10"
+  }
+]
