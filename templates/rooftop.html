@@ -27,7 +27,7 @@
       {{ m.rooftop_facts(r) }}
 
       {% if host_hotel %}
-      {% set book = affiliate('hotels', host_hotel.name ~ ' Nashville') %}
+      {% set book = affiliate('hotels', host_hotel.name) %}
       <h2>Stay in the building</h2>
       <p>{{ r.name }} is at {{ host_hotel.name }}. Staying there puts the rooftop an elevator ride from your room.</p>
       {% if book %}<p><a class="btn btn-neon" href="{{ book }}" rel="sponsored noopener" target="_blank">Check rates at {{ host_hotel.name }}</a></p>{% elif host_hotel.website %}<p><a href="{{ host_hotel.website }}" rel="noopener" target="_blank">Hotel website</a></p>{% endif %}
@@ -38,11 +38,14 @@
       <p>Hotels close to {{ r.neighborhood }} with their own rooftop.</p>
       <ul class="view-list">
         {% for h in nearby_hotels %}
-        {% set book = affiliate('hotels', h.name ~ ' Nashville') %}
+        {% set book = affiliate('hotels', h.name) %}
         <li><strong>{{ h.name }}</strong>{% if h.rooftop_name %}, home to {{ h.rooftop_name }}{% endif %}.
           {% if book %}<a href="{{ book }}" rel="sponsored noopener" target="_blank">Check rates</a>{% elif h.website %}<a href="{{ h.website }}" rel="noopener" target="_blank">Hotel website</a>{% endif %}</li>
         {% endfor %}
       </ul>
+      {% endif %}
+      {% if config.affiliate.hotels and (host_hotel or nearby_hotels) %}
+      <p class="disclose">"Check rates" links are affiliate links. If you book through them we may earn a commission at no extra cost to you. It never decides what we list. <a href="{{ url('/disclosure/') }}">More</a>.</p>
       {% endif %}
 
       {% if related %}

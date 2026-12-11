@@ -8,7 +8,8 @@ base_url: https://nashvillehigh.com
 language: en-US
 
 # Public contact address shown on the About and Advertise pages.
-# Set up free forwarding for this address at GoDaddy (or ImprovMX) before launch.
+# Mail to it forwards to the owner's Gmail through Forward Email (free plan;
+# two MX records and one encrypted forward-email TXT record at GoDaddy).
 contact_email: hello@nashvillehigh.com
 
 # Analytics. Mediavine Journey requires Google Analytics 4.
@@ -24,7 +25,9 @@ ad_head_snippet: ""
 # Affiliate link templates. {q} is replaced with a URL-encoded search query.
 # Leave empty to link straight to the official site instead.
 affiliate:
-  hotels: ""   # e.g. Expedia/Booking/Stay22 search URL with your affiliate ID and {q}
+  # Stay22 (affiliate ID: nashvillehigh). {q} is the hotel's name; Stay22 sends
+  # the reader to that hotel's page on Hotels.com, Booking.com or Expedia.
+  hotels: "https://www.stay22.com/allez/roam?aid=nashvillehigh&campaign=nashvillehigh&hotelname={q}&address={q}%2C+Nashville%2C+TN"
   tours: ""    # e.g. https://www.getyourguide.com/s/?q={q}&partner_id=YOURID
   tours_alt: "" # e.g. Viator search URL with your pid/mcid and {q}
   pool_passes: "" # e.g. ResortPass partner link with {q}
