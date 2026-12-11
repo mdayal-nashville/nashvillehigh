@@ -9,7 +9,7 @@
     {% set tour = affiliate(tour_kind, 'Nashville ' ~ e.name) if e.tour_link is not sameas false else None %}
     {% set pass = affiliate('pool_passes', e.name) if 'pool' in (e.type or '') else None %}
     <p class="small">
-      {% if pass %}<a class="btn btn-neon" href="{{ pass }}" rel="sponsored noopener" target="_blank">Check day-pass prices</a>{% elif tour %}<a class="btn btn-neon" href="{{ tour }}" rel="sponsored noopener" target="_blank">Check prices and dates</a>{% endif %}
+      {% if pass %}<a class="btn btn-neon" href="{{ pass }}" rel="sponsored noopener" target="_blank">Check day-pass prices</a>{% elif tour %}{% set site = 'GetYourGuide' if 'getyourguide.' in tour else ('Viator' if 'viator.' in tour else None) %}<a class="btn btn-neon" href="{{ tour }}" rel="sponsored noopener" target="_blank">{% if site and site in (e.platforms or []) %}Check prices and dates on {{ site }}{% elif site %}See Nashville {{ e.type }}s on {{ site }}{% else %}Check prices and dates{% endif %}</a>{% endif %}
       {% if e.platforms %}<span class="muted">Listed on: {{ e.platforms | join(', ') }}.</span>{% endif %}
     </p>
     <p class="verified">Checked {{ fmt_date(e.last_verified) }}</p>

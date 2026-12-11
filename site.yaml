@@ -22,20 +22,22 @@ adsense_client: ""          # e.g. ca-pub-1234567890 (interim, before Journey)
 # Mediavine). When set, it replaces AdSense.
 ad_head_snippet: ""
 
-# Affiliate link templates. {q} is replaced with a URL-encoded search query.
+# Affiliate link templates. {q} is replaced with a URL-encoded search query,
+# and {page} with a label for the page the link is on (e.g. guides_helicopter_tours),
+# so each program's reports show which pages earn.
 # Leave empty to link straight to the official site instead.
 affiliate:
   # Stay22 (affiliate ID: nashvillehigh). {q} is the hotel's name; Stay22 sends
   # the reader to that hotel's page on Hotels.com, Booking.com or Expedia.
-  hotels: "https://www.stay22.com/allez/roam?aid=nashvillehigh&campaign=nashvillehigh&hotelname={q}&address={q}%2C+Nashville%2C+TN"
+  hotels: "https://www.stay22.com/allez/roam?aid=nashvillehigh&campaign={page}&hotelname={q}&address={q}%2C+Nashville%2C+TN"
   # Tours: GetYourGuide (partner ID SSTNMFC). {q} is "Nashville " plus the
   # experience name. Set "tour_link": false on an experience the booking
   # sites don't carry.
-  tours: "https://www.getyourguide.com/s/?q={q}&partner_id=SSTNMFC&utm_medium=online_publisher"
+  tours: "https://www.getyourguide.com/s/?q={q}&partner_id=SSTNMFC&utm_medium=online_publisher&cmp={page}"
   # Viator (partner ID P00337302), used instead for experiences whose
   # "platforms" include Viator. Leave empty until the owner finishes Viator's
   # ID verification (unverified accounts don't earn), then set it to:
-  # https://www.viator.com/searchResults/all?text={q}&pid=P00337302&mcid=42383&medium=link
+  # https://www.viator.com/searchResults/all?text={q}&pid=P00337302&mcid=42383&medium=link&campaign={page}
   tours_alt: ""
   pool_passes: "" # e.g. ResortPass partner link with {q}
 

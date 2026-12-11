@@ -145,11 +145,22 @@ def abs_url(path):
     return config["base_url"].rstrip("/") + path
 
 
+def page_tag():
+    """Short label for the page being rendered, e.g. guides_helicopter_tours.
+
+    Affiliate templates put it in their campaign parameter ({page}), so each
+    program's reports show which page a click or booking came from.
+    """
+    tag = re.sub(r"[^a-z0-9]+", "_", Site.current.lower()).strip("_")
+    tag = tag.replace("_index_html", "").replace("_html", "")
+    return (tag or "home")[:50]
+
+
 def affiliate(kind, query, fallback=None):
     tpl = (config.get("affiliate") or {}).get(kind) or ""
     if not tpl:
         return fallback
-    return tpl.replace("{q}", urllib.parse.quote_plus(query))
+    return tpl.replace("{q}", urllib.parse.quote_plus(query)).replace("{page}", page_tag())
 
 
 def maps_link(name, address):
