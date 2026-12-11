@@ -103,14 +103,14 @@ sourced. Protect that above everything else.
 Done as of December 10, 2026 (don't ask the owner for these again):
 - Google Analytics 4 is live (`ga4_id` in site.yaml). Search Console is verified
   with the file in `root/` (never delete it) and the sitemap is submitted.
-- Stay22 is live for hotel links (affiliate ID `nashvillehigh`), and for tour
-  links through Expedia's Nashville activities until GetYourGuide is ready.
+- Stay22 is live for hotel links (affiliate ID `nashvillehigh`).
+- GetYourGuide is live for tour links (partner ID `SSTNMFC`).
 - hello@nashvillehigh.com forwards to the owner through Forward Email.
 
-Still open: GetYourGuide (signed up; once the owner signs in to the partner
-portal, swap the `tours` template for the GetYourGuide one with the partner ID,
-which pays more than the Expedia route), Viator (sign-up not finished), and
-ResortPass via Impact for `pool_passes` (optional). Ask for at most one of these
+Still open: Viator (the owner started affiliate enrollment; once the Viator
+partner ID is known, fill `tours_alt` in site.yaml and Viator-listed tours
+switch to it automatically), and ResortPass via Impact for `pool_passes`
+(optional). Ask for at most one of these
 per week, and only in the owner to-dos.
 
 Real-estate note: Tennessee only allows licensed brokers to be paid for

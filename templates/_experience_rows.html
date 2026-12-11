@@ -5,7 +5,8 @@
     <p class="muted small">{{ e.type | capitalize }}{% if e.operator %}, run by {{ e.operator }}{% endif %}{% if e.neighborhood_or_departure %}, from {{ e.neighborhood_or_departure }}{% endif %}</p>
     {% if e.summary %}<p>{{ e.summary }}</p>{% endif %}
     {% if e.price_note %}<p class="small"><strong>Price:</strong> {{ e.price_note }}</p>{% endif %}
-    {% set tour = affiliate('tours', 'Nashville ' ~ e.name) if e.tour_link is not sameas false else None %}
+    {% set tour_kind = 'tours_alt' if ('Viator' in (e.platforms or []) and config.affiliate.tours_alt) else 'tours' %}
+    {% set tour = affiliate(tour_kind, 'Nashville ' ~ e.name) if e.tour_link is not sameas false else None %}
     {% set pass = affiliate('pool_passes', e.name) if 'pool' in (e.type or '') else None %}
     <p class="small">
       {% if pass %}<a class="btn btn-neon" href="{{ pass }}" rel="sponsored noopener" target="_blank">Check day-pass prices</a>{% elif tour %}<a class="btn btn-neon" href="{{ tour }}" rel="sponsored noopener" target="_blank">Check prices and dates</a>{% endif %}
