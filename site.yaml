@@ -13,7 +13,7 @@ language: en-US
 contact_email: hello@nashvillehigh.com
 
 # Analytics. Mediavine Journey requires Google Analytics 4.
-ga4_id: ""                 # e.g. G-XXXXXXXXXX
+ga4_id: "G-C7VZR5N3RM"      # Google Analytics 4, property "Nashville High"
 cloudflare_beacon_token: "" # optional, cookie-free analytics
 
 # Display ads. Paste the network's site ID once approved.

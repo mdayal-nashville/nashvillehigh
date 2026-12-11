@@ -363,6 +363,12 @@ def build():
         (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {abs_url('/sitemap.xml')}\n")
         (OUT / "CNAME").write_text("nashvillehigh.com\n")
         (OUT / ".nojekyll").write_text("")
+        # Files that must sit at the site root, such as search engine
+        # verification files. Copied as-is; never delete them.
+        if (ROOT / "root").is_dir():
+            for f in (ROOT / "root").iterdir():
+                if f.is_file():
+                    shutil.copy(f, OUT / f.name)
         feed = env.get_template("feed.xml").render(items=guides[:20], build_date=TODAY)
         (OUT / "feed.xml").write_text(feed)
 
