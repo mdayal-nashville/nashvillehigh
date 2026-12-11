@@ -1,0 +1,45 @@
+{
+  "_about": "Freely licensed photos from Wikimedia Commons, by listing. scripts/fetch_photos.py checks each file's license (public domain, CC0, CC BY or CC BY-SA only), downloads it at build time and fills in the credit. Never add photos from other sites, venue websites or social media. Use 'credit' only to correct an author line Commons gets wrong.",
+  "viewpoints": {
+    "john-seigenthaler-pedestrian-bridge": {
+      "file": "File:Shelby Street Bridge 2008.jpg",
+      "alt": "The John Seigenthaler Pedestrian Bridge crossing the Cumberland River, with the downtown Nashville skyline behind it"
+    },
+    "love-circle": {
+      "file": "File:View of Downtown Nashville from Love Circle.jpg",
+      "alt": "Downtown Nashville towers seen from the Love Circle hilltop"
+    },
+    "bicentennial-capitol-mall-state-park": {
+      "file": "File:Bicentenial Capitol Mall Park.jpg",
+      "alt": "Bicentennial Capitol Mall State Park seen from above, stretching toward downtown"
+    },
+    "riverfront-park": {
+      "file": "File:Old Train Depot @ River Front Park - April 2015.jpg",
+      "alt": "The old train depot pavilion at Riverfront Park beside the Cumberland River"
+    }
+  },
+  "towers": {
+    "paramount-tower-1010-church": {
+      "file": "File:Paramount Tower under construction.jpg",
+      "alt": "Paramount Tower under construction among downtown Nashville high-rises in 2026"
+    },
+    "505-church": {
+      "file": "File:505 from Broadway and 5th.png",
+      "alt": "The 505 tower seen from Broadway and Fifth Avenue"
+    },
+    "four-seasons-private-residences-nashville": {
+      "file": "File:Four Seasons Tower Nashville.jpg",
+      "alt": "The glass Four Seasons tower in SoBro, Nashville, seen from below"
+    },
+    "viridian": {
+      "file": "File:Viridian.jpg",
+      "alt": "The Viridian condominium tower on Church Street, Nashville"
+    }
+  },
+  "pages": {
+    "views": {
+      "file": "File:Nashville Skyline from Ft Negly 2024.jpg",
+      "alt": "Panorama of the Nashville skyline from Fort Negley in 2024"
+    }
+  }
+}
