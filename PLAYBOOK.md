@@ -107,8 +107,10 @@ Done as of December 10, 2026 (don't ask the owner for these again):
 - GetYourGuide is live for tour links (partner ID `SSTNMFC`).
 - hello@nashvillehigh.com forwards to the owner through Forward Email.
 
-Still open: Viator (the owner started affiliate enrollment; once the Viator
-partner ID is known, fill `tours_alt` in site.yaml and Viator-listed tours
+Still open: Viator (enrolled, partner ID `P00337302`; the owner must finish
+Viator's ID verification, a photo ID and a selfie, in the Viator partner
+dashboard. Once the dashboard no longer says "Account verification required",
+fill `tours_alt` with the link in the site.yaml comment and Viator-listed tours
 switch to it automatically), and ResortPass via Impact for `pool_passes`
 (optional). Ask for at most one of these
 per week, and only in the owner to-dos.

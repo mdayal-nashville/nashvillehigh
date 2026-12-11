@@ -32,9 +32,10 @@ affiliate:
   # experience name. Set "tour_link": false on an experience the booking
   # sites don't carry.
   tours: "https://www.getyourguide.com/s/?q={q}&partner_id=SSTNMFC&utm_medium=online_publisher"
-  # Viator, used instead for experiences whose "platforms" include Viator.
-  # Once the Viator partner ID (P00...) is known:
-  # https://www.viator.com/searchResults/all?text={q}&pid=P00XXXXXX&mcid=42383&medium=link
+  # Viator (partner ID P00337302), used instead for experiences whose
+  # "platforms" include Viator. Leave empty until the owner finishes Viator's
+  # ID verification (unverified accounts don't earn), then set it to:
+  # https://www.viator.com/searchResults/all?text={q}&pid=P00337302&mcid=42383&medium=link
   tours_alt: ""
   pool_passes: "" # e.g. ResortPass partner link with {q}
 
