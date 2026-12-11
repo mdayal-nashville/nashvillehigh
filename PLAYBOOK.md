@@ -122,7 +122,17 @@ structure with a Tennessee real-estate attorney before the first deal.
 
 ## Editorial calendar (one per week; skip ahead if a topic is stale)
 
-- Jan: All-ages rooftops; Rooftop brunch
+The angle is "the high life, from above": lean upscale where it's bookable,
+since a luxury hotel night or private charter earns far more per click than a
+cheap tour. Never cover private people or social events we didn't verify;
+stick to places and things a reader can book.
+
+- Next up (December 2026): add a "Worth the splurge" section to the existing
+  guide content/guides/hotels-with-rooftops.md (Four Seasons, 1 Hotel, The
+  Joseph, W, Conrad: what the room gets you on the roof), rather than a
+  separate page that would duplicate it
+- Jan: Proposal spots with a view (rooftops that take private bookings, free
+  overlooks for a quiet moment); All-ages rooftops; Rooftop brunch
 - Feb: Date-night rooftops for Valentine's; Nashville's tallest buildings explained
 - Mar: Sunset rooftops (west-facing); Spring 2027 rooftop openings
 - Apr: Rooftops near the Ryman and Bridgestone Arena for show nights
@@ -133,3 +143,5 @@ structure with a Tennessee real-estate attorney before the first deal.
 - Oct: Heated rooftops, winter 2027-28 refresh
 - Nov: New Year's Eve 2027-28 refresh
 - Any month: high-rise explainers (condo vs rental towers, what's under construction)
+- Any month (upscale): spa and cabana day passes; private helicopter charters;
+  Nashville's penthouses and highest condos (facts only, no owners' names)
