@@ -28,7 +28,11 @@ affiliate:
   # Stay22 (affiliate ID: nashvillehigh). {q} is the hotel's name; Stay22 sends
   # the reader to that hotel's page on Hotels.com, Booking.com or Expedia.
   hotels: "https://www.stay22.com/allez/roam?aid=nashvillehigh&campaign=nashvillehigh&hotelname={q}&address={q}%2C+Nashville%2C+TN"
-  tours: ""    # e.g. https://www.getyourguide.com/s/?q={q}&partner_id=YOURID
+  # Tours, for now through Stay22 to Expedia's Nashville activities (same
+  # affiliate ID). Switch to GetYourGuide once its partner ID is available:
+  # https://www.getyourguide.com/s/?q={q}&partner_id=YOURID
+  # Set "tour_link": false on an experience that the booking site doesn't carry.
+  tours: "https://www.stay22.com/allez/expedia?aid=nashvillehigh&campaign=nashvillehigh&category=activity&address=Nashville%2C+TN&search={q}"
   tours_alt: "" # e.g. Viator search URL with your pid/mcid and {q}
   pool_passes: "" # e.g. ResortPass partner link with {q}
 
