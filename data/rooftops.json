@@ -979,7 +979,7 @@
     "status": "unverified",
     "status_note": "Only one undated guide read; status not confirmed",
     "type": "rooftop bar",
-    "host_building": "Nashville",
+    "host_building": null,
     "neighborhood": "Downtown",
     "address": "505 3rd Ave N, Nashville, TN 37201",
     "floor_or_height": "7th floor",
