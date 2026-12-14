@@ -94,7 +94,7 @@
     "host_building": "The Nash, Opal Collection (formerly Bobby Hotel)",
     "neighborhood": "Downtown",
     "address": "230 4th Ave N, Nashville, TN 37219",
-    "floor_or_height": "6 stories up",
+    "floor_or_height": "10th floor",
     "views": [
       "skyline"
     ],
@@ -110,6 +110,7 @@
     "summary": "The old Bobby Hotel roof, now under The Nash name, still built around its vintage 1956 Scenicruiser bus, with a pool and city views. In winter it becomes a lodge with seven clear private igloos and a fireplace.",
     "sources": [
       "https://www.opalcollection.com/the-nash/",
+      "https://www.visitmusiccity.com/media/press-release/2026/nashvilles-rooftop-igloos-return-nov-27-nash-debuts-elevate-lodge",
       "https://nashvilleguru.com/54030/rooftop-bars-nashville",
       "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville",
       "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/"
@@ -329,30 +330,31 @@
     "name": "The Twelve Thirty Club",
     "slug": "twelve-thirty-club",
     "status": "open",
-    "status_note": null,
+    "status_note": "Closed Christmas Day; short hours (4-9 p.m.) on Christmas Eve",
     "type": "rooftop restaurant",
-    "host_building": null,
+    "host_building": "Fifth + Broadway",
     "neighborhood": "Downtown",
-    "address": null,
+    "address": "550 Broadway, Nashville, TN 37203",
     "floor_or_height": null,
     "views": [
       "skyline"
     ],
     "winter": null,
-    "reservations": null,
+    "reservations": "accepted",
     "age_policy": null,
     "pool": null,
     "dress_code": null,
     "good_for": [
       "brunch"
     ],
-    "website": null,
-    "summary": "A downtown restaurant and bar with a rooftop and downtown views, known for its weekend brunch on Saturdays and Sundays.",
+    "website": "https://thetwelvethirtyclub.com/level/rooftop/",
+    "summary": "The top level of a multi-floor supper club at Fifth + Broadway, with cocktails, a DJ and a raised view over the Broadway crowds. Weekend hours start at 10 a.m., and VIP tables can be booked ahead.",
     "sources": [
+      "https://thetwelvethirtyclub.com/level/rooftop/",
+      "https://nashvilledowntown.com/go/the-twelve-thirty-club",
       "https://nashvilleguru.com/54030/rooftop-bars-nashville"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "last_verified": "2026-12-14"
   },
   {
     "name": "lou/na",
@@ -392,24 +394,25 @@
     "type": "hotel rooftop bar",
     "host_building": "Waymore's Guest House",
     "neighborhood": "East Nashville",
-    "address": null,
+    "address": "811 Main St, Nashville, TN 37206",
     "floor_or_height": null,
     "views": [
       "skyline"
     ],
-    "winter": null,
+    "winter": "partially covered",
     "reservations": null,
     "age_policy": null,
     "pool": null,
     "dress_code": null,
     "good_for": [],
-    "website": null,
-    "summary": "An East Nashville rooftop at Waymore's Guest House with wide views back toward downtown, drink specials, and alcohol-free cocktails on the menu.",
+    "website": "https://waymoresnashville.com/eat-drink",
+    "summary": "A plant-filled indoor-outdoor rooftop lounge at Waymore's in East Nashville, known for one of the better skyline views away from downtown. It opens late afternoon Tuesday to Saturday, with decks and alcoves for groups.",
     "sources": [
-      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+      "https://waymoresnashville.com/eat-drink",
+      "https://www.nashvillescene.com/bon/2025/food-and-drink/writers-choice/tall-tales/article_c6169a23-e2fd-4117-8a5b-6287148a89c6.html",
+      "https://nashvilleguru.com/businesses/tall-tales-rooftop-at-waymore"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "last_verified": "2026-12-14"
   },
   {
     "name": "Heirloom Rooftop",
@@ -446,24 +449,25 @@
     "type": "hotel rooftop bar",
     "host_building": "Moxy Nashville Downtown",
     "neighborhood": "Lower Broadway",
-    "address": null,
+    "address": "110 3rd Ave S, Nashville, TN 37201",
     "floor_or_height": "5th floor",
     "views": [
       "skyline"
     ],
     "winter": "partially covered",
-    "reservations": null,
+    "reservations": "accepted",
     "age_policy": null,
     "pool": null,
-    "dress_code": null,
+    "dress_code": "Casual",
     "good_for": [],
-    "website": null,
-    "summary": "A fifth-floor hotel rooftop near Broadway with skyline views and a large indoor area if the weather turns.",
+    "website": "https://www.marriott.com/en-us/hotels/bnaox-moxy-nashville-downtown/dining/",
+    "summary": "A fifth-floor rooftop restaurant and bar at the Moxy, a block off Broadway, serving Southern-leaning food with skyline views and indoor seating if the weather turns. It opens late afternoon on weekdays and for brunch hours on weekends.",
     "sources": [
+      "https://www.marriott.com/en-us/hotels/bnaox-moxy-nashville-downtown/dining/",
+      "https://nashvilleguru.com/businesses/moxy-rooftop-downtown",
       "https://nashvilleguru.com/54030/rooftop-bars-nashville"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "last_verified": "2026-12-14"
   },
   {
     "name": "L.A. Jackson",
@@ -497,26 +501,32 @@
     "name": "Fogg Street Lawn Club",
     "slug": "fogg-street-lawn-club",
     "status": "open",
-    "status_note": null,
+    "status_note": "Hours can change on game days",
     "type": "rooftop lounge",
     "host_building": null,
     "neighborhood": "SoBro",
-    "address": null,
+    "address": "648 Fogg St, Nashville, TN 37203",
     "floor_or_height": null,
-    "views": [],
+    "views": [
+      "skyline"
+    ],
     "winter": null,
-    "reservations": null,
+    "reservations": "accepted",
     "age_policy": null,
     "pool": null,
     "dress_code": null,
-    "good_for": [],
-    "website": null,
-    "summary": "A SoBro club-style restaurant and bar whose rooftop has a lawn for bowling.",
+    "good_for": [
+      "groups",
+      "brunch"
+    ],
+    "website": "https://foggstreet.com/",
+    "summary": "A club-style restaurant and bar in SoBro whose 8,000-square-foot rooftop lawn is set up for British-style lawn bowling, with skyline views and covered VIP seating. It has a kids' menu and opens earlier on weekends; hours shift on game days.",
     "sources": [
+      "https://foggstreet.squarespace.com/contact",
+      "https://whatnow.com/nashville/restaurants/fogg-street-lawn-club-coming-to-downtown-nashville/",
       "https://nashvilleguru.com/54030/rooftop-bars-nashville"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "last_verified": "2026-12-14"
   },
   {
     "name": "The Hampton Social",
@@ -551,54 +561,59 @@
     "slug": "sirocco-east-nashville",
     "status": "open",
     "status_note": null,
-    "type": "rooftop bar",
+    "type": "rooftop lounge",
     "host_building": null,
     "neighborhood": "East Nashville",
-    "address": null,
+    "address": "970 Woodland St, Nashville, TN 37206",
     "floor_or_height": null,
     "views": [
       "Five Points"
     ],
     "winter": null,
-    "reservations": null,
+    "reservations": "accepted",
     "age_policy": null,
     "pool": null,
-    "dress_code": null,
-    "good_for": [],
-    "website": null,
-    "summary": "An East Nashville rooftop looking down over the Five Points area.",
-    "sources": [
-      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+    "dress_code": "Business casual",
+    "good_for": [
+      "brunch",
+      "dinner"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "website": "https://www.the-sirocco.com/",
+    "summary": "A Mediterranean restaurant in East Nashville with a rooftop lounge above the Five Points area. Brunch runs on weekends and tables are booked online.",
+    "sources": [
+      "https://www.the-sirocco.com/",
+      "https://www.opentable.com.au/r/the-sirocco-nashville",
+      "https://nashvilleguru.com/businesses/sirocco"
+    ],
+    "last_verified": "2026-12-14"
   },
   {
     "name": "The Henry",
     "slug": "the-henry-12-south",
     "status": "open",
-    "status_note": null,
+    "status_note": "Closed Christmas Day",
     "type": "rooftop restaurant",
     "host_building": null,
     "neighborhood": "12 South",
-    "address": null,
-    "floor_or_height": null,
+    "address": "2803 12th Ave S, Suite 105, Nashville, TN 37204",
+    "floor_or_height": "2nd floor",
     "views": [],
-    "winter": null,
+    "winter": "partially covered",
     "reservations": "accepted",
     "age_policy": null,
     "pool": null,
     "dress_code": null,
     "good_for": [
+      "brunch",
       "dinner"
     ],
-    "website": null,
-    "summary": "A 12 South restaurant with a rooftop patio that you can reserve.",
+    "website": "https://thehenryrestaurant.com/locations/nashville/",
+    "summary": "A 12 South neighborhood restaurant with a second-floor rooftop patio off the main dining room; the roof and walls retract, and heaters keep it usable in cooler months. Weekend brunch runs from 8 a.m.",
     "sources": [
-      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+      "https://thehenryrestaurant.com/locations/nashville/",
+      "https://nashvilleguru.com/169904/a-look-inside-the-henry-nashville"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "last_verified": "2026-12-14"
   },
   {
     "name": "Luke's 32 Bridge",
@@ -721,8 +736,8 @@
     "type": "honky-tonk rooftop",
     "host_building": "Tin Roof Broadway",
     "neighborhood": "Lower Broadway",
-    "address": null,
-    "floor_or_height": null,
+    "address": "316 Broadway, Nashville, TN 37201",
+    "floor_or_height": "3rd level",
     "views": [
       "skyline"
     ],
@@ -731,14 +746,18 @@
     "age_policy": null,
     "pool": null,
     "dress_code": null,
-    "good_for": [],
-    "website": null,
-    "summary": "Said to be Broadway's smallest rooftop, though it still has big views of the city.",
+    "good_for": [
+      "groups",
+      "live music"
+    ],
+    "website": "https://www.tinroofbroadway.com/",
+    "summary": "A multi-level honky-tonk on Lower Broadway with a small third-level rooftop patio, often billed as Broadway's smallest, that groups of up to about 30 can book. Live music runs from late morning until 3 a.m.",
     "sources": [
+      "https://www.tinroofbroadway.com/",
+      "https://letsbatch.com/blog/the-nashville-bar-thats-been-getting-it-right-since-2002",
       "https://nashvilleguru.com/54030/rooftop-bars-nashville"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "last_verified": "2026-12-14"
   },
   {
     "name": "Lainey Wilson's Bell Bottoms Up",
@@ -960,7 +979,7 @@
     "status": "unverified",
     "status_note": "Only one undated guide read; status not confirmed",
     "type": "rooftop bar",
-    "host_building": null,
+    "host_building": "Nashville",
     "neighborhood": "Downtown",
     "address": "505 3rd Ave N, Nashville, TN 37201",
     "floor_or_height": "7th floor",

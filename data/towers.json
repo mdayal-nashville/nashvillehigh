@@ -514,23 +514,26 @@
     "name": "Pendry Hotel and Residences Nashville",
     "slug": "pendry-residences-nashville",
     "tenure": "hotel residences",
-    "status": "unverified",
-    "neighborhood": "Not yet confirmed",
+    "status": "under construction",
+    "neighborhood": "The Gulch",
     "address": null,
     "floors": 30,
     "height_ft": 388,
     "year_completed": 2027,
-    "units": null,
-    "developer": "SomeraRoad",
-    "amenities": [],
-    "price_note": null,
-    "summary": "This 30-story hotel-and-residence tower began full-scale construction in mid-2025, according to Wikipedia. The Real Deal names SomeraRoad as the developer. Its exact site was not confirmed.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville",
-      "https://therealdeal.com/national/nashville/2026/03/11/dac-developments-closes-on-nashville-site-for-53-story-tower"
+    "units": 146,
+    "developer": "SomeraRoad with Trestle Studio",
+    "amenities": [
+      "180-room Pendry hotel below",
+      "owners-only pool (3rd floor)"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "price_note": "Residences listed from above $2 million (July 2026)",
+    "summary": "A 30-story tower in the Paseo South Gulch development pairing a 180-room Pendry hotel with 146 for-sale residences on the upper floors, including ten penthouses. The developer announced the groundbreaking in July 2025 and targets 2027.",
+    "sources": [
+      "https://www.hospitalitynet.org/announcement/41012954/pendry-hotels-resorts-announces-groundbreaking-of-pendry-nashville-and-pendry-residences-nashville",
+      "https://resident.com/real-estate/2026/07/30/pendry-residences-nashville-unveils-an-exclusive-penthouse-collection-above-music-city",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    ],
+    "last_verified": "2026-12-14"
   },
   {
     "name": "Ray Nashville",
