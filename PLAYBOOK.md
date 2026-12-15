@@ -105,15 +105,12 @@ Done as of December 10, 2026 (don't ask the owner for these again):
   with the file in `root/` (never delete it) and the sitemap is submitted.
 - Stay22 is live for hotel links (affiliate ID `nashvillehigh`).
 - GetYourGuide is live for tour links (partner ID `SSTNMFC`).
+- Viator is live for tours listed on Viator (partner ID `P00337302`; ID
+  verification finished December 15, 2026, and `tours_alt` is set).
 - hello@nashvillehigh.com forwards to the owner through Forward Email.
 
-Still open: Viator (enrolled, partner ID `P00337302`; the owner must finish
-Viator's ID verification, a photo ID and a selfie, in the Viator partner
-dashboard. Once the dashboard no longer says "Account verification required",
-fill `tours_alt` with the link in the site.yaml comment and Viator-listed tours
-switch to it automatically), and ResortPass via Impact for `pool_passes`
-(optional). Ask for at most one of these
-per week, and only in the owner to-dos.
+Still open: ResortPass via Impact for `pool_passes` (optional). Ask for it
+only in the owner to-dos.
 
 Real-estate note: Tennessee only allows licensed brokers to be paid for
 referring buyers or sellers. Real-estate sponsors pay a flat monthly fee for a
