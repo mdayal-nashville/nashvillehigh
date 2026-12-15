@@ -237,15 +237,15 @@
     "name": "Margaritaville Hotel Nashville",
     "slug": "margaritaville-hotel-nashville",
     "neighborhood": "Downtown",
-    "rooftop_name": null,
-    "rooftop_type": "pool",
+    "rooftop_name": "Fins Bar & Rooftop (4th-floor pool)",
+    "rooftop_type": "bar and pool",
     "open_to_public": true,
-    "access_note": "Listed in ResortPass's Nashville rooftop-pool search with a day pass from $35 (Dec 2026).",
-    "website": null,
+    "access_note": "The hotel sells pool day passes through ResortPass (from $35, adults only); Fins is open to the public daily. The pool runs year-round for guests and is heated, but the hotel warns it cools on cold days.",
+    "website": "https://www.margaritavilleresorts.com/margaritaville-hotel-nashville/faq",
     "sources": [
-      "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop"
+      "https://www.margaritavilleresorts.com/margaritaville-hotel-nashville/faq",
+      "https://www.resortpass.com/hotels/margaritaville-hotel-nashville"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "last_verified": "2026-12-14"
   }
 ]
