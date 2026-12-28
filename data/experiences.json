@@ -26,11 +26,11 @@
     "platforms": [
       "Viator"
     ],
-    "summary": "The longest of the Nashville helicopter tours on Viator, pairing downtown with the surrounding hills on an evening flight. Check the listing for the operator and departure point.",
+    "summary": "The longest of the Nashville helicopter tours on Viator: an evening flight of 20-25 minutes over downtown, Sylvan Park and the stadium area, timed for sunset or city lights. Check the listing for the operator and departure point.",
     "sources": [
       "https://www.viator.com/Nashville-tours/Helicopter-Tours/d799-g1-c2"
     ],
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-28"
   },
   {
     "name": "Nashville Helicopter Tour: Quick Hop",
@@ -105,7 +105,7 @@
     "type": "rooftop pool day pass",
     "operator": "Four Seasons Hotel and Spa Nashville",
     "neighborhood_or_departure": "Downtown / SoBro",
-    "price_note": "Day pass from $50, daybed from $165, cabana from $500 on ResortPass, as of December 2026.",
+    "price_note": "Day pass from $100, Sunday Pool Club (1-5 p.m.) from $50, daybed for two from $165 on ResortPass, as of late December 2026. No cabana was listed in this check.",
     "platforms": [
       "ResortPass"
     ],
@@ -113,7 +113,7 @@
     "sources": [
       "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop"
     ],
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-28"
   },
   {
     "name": "The Joseph pool day pass",
@@ -212,6 +212,6 @@
     "sources": [
       "https://www.resortpass.com/s/us/tn/nashville/pool/rooftop"
     ],
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-28"
   }
 ]
