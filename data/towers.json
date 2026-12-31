@@ -204,18 +204,22 @@
     "floors": 34,
     "height_ft": 404,
     "year_completed": 2022,
-    "units": 220,
-    "developer": null,
+    "units": 196,
+    "developer": "Propst Development",
     "amenities": [
-      "on-site hotel"
+      "on-site hotel",
+      "rooftop pool with cabanas",
+      "24-hour concierge",
+      "fitness center"
     ],
     "price_note": null,
-    "summary": "This West End tower has about 220 condominiums above a 14-floor hotel.",
+    "summary": "The Residences at Broadwest put 196 condominiums on the 20 floors above the 14-floor Conrad Nashville hotel, at the West End and Broadway split.",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville",
+      "https://hospitalitynet.org/announcement/41002983.html",
+      "https://www.coopercarry.com/projects/the-residences-at-broadwest/"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "last_verified": "2026-12-21"
   },
   {
     "name": "Viridian",
@@ -242,7 +246,7 @@
   {
     "name": "805 Lea",
     "slug": "805-lea",
-    "tenure": null,
+    "tenure": "rental",
     "status": "completed",
     "neighborhood": "SoBro",
     "address": "805 Lea Avenue",
@@ -251,14 +255,18 @@
     "year_completed": 2021,
     "units": 354,
     "developer": null,
-    "amenities": [],
-    "price_note": null,
-    "summary": "805 Lea is a 31-story SoBro residential tower that opened in 2021 with about 350 units.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    "amenities": [
+      "resident lounge",
+      "rooftop resident lounge"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "price_note": null,
+    "summary": "805 Lea is a 31-story rental tower in SoBro with 354 apartments, from studios to two-bedrooms, clad in oxidized stainless steel panels. It opened in 2021.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville",
+      "https://www.hastingsarchitecture.com/?p=3716",
+      "https://nashvilledowntown.com/go/805-lea"
+    ],
+    "last_verified": "2026-12-21"
   },
   {
     "name": "Pullman at Gulch Union",
@@ -305,67 +313,83 @@
   {
     "name": "Albion Music Row",
     "slug": "albion-music-row",
-    "tenure": null,
+    "tenure": "rental",
     "status": "completed",
     "neighborhood": "Music Row/Midtown",
-    "address": "14th Avenue South & McGavock Street",
+    "address": "1501 McGavock Street",
     "floors": 29,
     "height_ft": 350,
     "year_completed": 2026,
     "units": 458,
-    "developer": null,
-    "amenities": [],
-    "price_note": null,
-    "summary": "Albion is a 29-story residential tower with about 460 units in the Midtown and Music Row area, completed in 2026.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    "developer": "Albion Residential",
+    "amenities": [
+      "rooftop pool",
+      "indoor and outdoor fitness",
+      "podcast studio",
+      "coworking space",
+      "public plaza with performance lawn"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "price_note": null,
+    "summary": "Albion Music Row is a 29-story rental tower on the former Beaman dealership site with 458 apartments, from micro units to three-bedrooms. It fully opened in July 2026, and a second tower is planned.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville",
+      "https://rejournals.com/primary-construction-completed-at-458-unit-albion-music-row-in-nashville/",
+      "https://rebusinessonline.com/albion-delivers-458-unit-residential-community-in-midtown-nashville/"
+    ],
+    "last_verified": "2026-12-21"
   },
   {
     "name": "Modera McGavock",
     "slug": "modera-mcgavock",
-    "tenure": null,
+    "tenure": "rental",
     "status": "completed",
     "neighborhood": "The Gulch",
-    "address": null,
+    "address": "1212 McGavock Street",
     "floors": 29,
     "height_ft": 325,
     "year_completed": 2025,
     "units": 396,
-    "developer": null,
+    "developer": "Mill Creek Residential",
     "amenities": [
+      "rooftop pool",
+      "sky lounge",
       "ground-floor retail (about 12,000 sq ft)"
     ],
     "price_note": null,
-    "summary": "Modera McGavock is a 2025 Gulch tower with nearly 400 homes above street-level retail.",
+    "summary": "Modera McGavock is a 29-story Gulch rental tower with 396 apartments, a rooftop pool and sky lounge, and shops at street level. It was finished in 2025.",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville",
+      "https://millcreekplaces.com/2025/07/mill-creek-announces-start-of-preleasing-at-modera-mcgavock/",
+      "https://www.costar.com/article/999735803/developer-completes-luxury-apartment-tower-with-rooftop-pool-sky-lounge-in-nashville"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "last_verified": "2026-12-21"
   },
   {
     "name": "Olive at Peabody Union",
     "slug": "olive-at-peabody-union",
-    "tenure": null,
+    "tenure": "rental",
     "status": "completed",
     "neighborhood": "SoBro",
     "address": "30 Peabody Street",
     "floors": 27,
     "height_ft": 325,
     "year_completed": 2025,
-    "units": null,
-    "developer": null,
-    "amenities": [],
-    "price_note": null,
-    "summary": "Olive is the residential high-rise in SoBro's Peabody Union development, completed in 2025.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    "units": 354,
+    "developer": "Hensler Development Group, Stiles and PGIM Real Estate",
+    "amenities": [
+      "sky lounge",
+      "pool and hot tub",
+      "fitness center"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "price_note": null,
+    "summary": "Olive is the 27-story apartment tower at Peabody Union on the Cumberland riverfront in SoBro, with about 354 homes from studios to three-bedroom penthouses and a speakeasy-style sky lounge. Move-ins began in 2025.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville",
+      "https://www.stiles.com/wp-content/uploads/2025/01/Meet-Olive-New-Nashville-Residences-The-Tennessean-012725.pdf",
+      "https://www.connectcre.com/stories/nashville-tower-developer-provides-project-details-renderings/",
+      "https://www.multihousingnews.com/pgim-venture-lands-310m-for-nashville-mixed-use/"
+    ],
+    "last_verified": "2026-12-21"
   },
   {
     "name": "ICON in the Gulch",
@@ -377,8 +401,8 @@
     "floors": 22,
     "height_ft": 279,
     "year_completed": 2008,
-    "units": 424,
-    "developer": null,
+    "units": null,
+    "developer": "Bristol Development Group and MarketStreet Equities Group",
     "amenities": [
       "two pools",
       "two fitness centers",
@@ -388,12 +412,13 @@
       "street-level retail"
     ],
     "price_note": "For-sale listings shown from about $399K (1-bed, ~616 sq ft) to about $1.08M (2-bed), averaging ~$503/sq ft, as viewed Dec 2026 (listing aggregator; listings undated)",
-    "summary": "ICON is a large Gulch condo tower with more than 400 homes over a retail base and a parking garage, with two pools and two fitness centers.",
+    "summary": "ICON is a large Gulch condo tower, finished in 2008, with roughly 420 homes over a retail base and an eight-level parking garage, plus two pools and two fitness centers.",
     "sources": [
-      "https://highrises.com/buildings/nashville_tn/icon-in-the-gulch_600-12th-ave-s_1698"
+      "https://highrises.com/buildings/nashville_tn/icon-in-the-gulch_600-12th-ave-s_1698",
+      "https://skyscraperpage.com/b41525",
+      "https://www.choateco.com/project/icon-in-the-gulch/"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "last_verified": "2026-12-21"
   },
   {
     "name": "Twelve Twelve",
@@ -440,23 +465,30 @@
   {
     "name": "Adelicia",
     "slug": "adelicia",
-    "tenure": null,
+    "tenure": "condo",
     "status": "completed",
     "neighborhood": "Midtown",
-    "address": null,
+    "address": "900 20th Avenue South",
     "floors": 18,
     "height_ft": 230,
-    "year_completed": 2009,
-    "units": null,
-    "developer": null,
-    "amenities": [],
-    "price_note": null,
-    "summary": "Adelicia is an 18-story Midtown residential building completed in 2009.",
-    "sources": [
-      "https://www.highrises.com/buildings/nashville_tn?page=2"
+    "year_completed": null,
+    "units": 186,
+    "developer": "Corner Realty Partners",
+    "amenities": [
+      "concierge",
+      "24-hour security",
+      "fitness center",
+      "pool deck",
+      "private dog park"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "price_note": null,
+    "summary": "The Adelicia is an 18-story Midtown condo tower near Vanderbilt with 186 homes, from ground-level townhouses to custom penthouses on the top two floors, above a concealed parking garage.",
+    "sources": [
+      "https://www.brasfieldgorrie.com/projects/adelicia-condominiums",
+      "https://skyscraperpage.com/b41858",
+      "https://highrises.com/buildings/nashville_tn/adelicia_900-20th-ave-s_1702"
+    ],
+    "last_verified": "2026-12-21"
   },
   {
     "name": "Terrazzo",
@@ -538,23 +570,31 @@
   {
     "name": "Ray Nashville",
     "slug": "ray-nashville",
-    "tenure": null,
+    "tenure": "rental",
     "status": "under construction",
     "neighborhood": "Pie Town (SoBro/Gulch edge)",
     "address": "601 Lafayette Street",
     "floors": 32,
     "height_ft": 360,
     "year_completed": 2027,
-    "units": 411,
-    "developer": null,
-    "amenities": [],
-    "price_note": null,
-    "summary": "Ray Nashville is a topped-out mixed-use tower on Lafayette Street with about 410 homes, due in 2027.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+    "units": 367,
+    "developer": "Ray and VeLa Development Partners",
+    "amenities": [
+      "outdoor pool",
+      "gym and yoga studio",
+      "spa",
+      "coworking space",
+      "ground-floor retail"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "price_note": null,
+    "summary": "Ray Nashville is a 32-story rental tower on Lafayette Street in Pie Town with 367 apartments and art by Nashville creatives. It has topped out and is due to open in spring 2027.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville",
+      "https://fox17.com/news/local/gallery/ray-develops-multifamily-apartments-blending-art-culture-and-community-with-top-architects-pie-town-nashville-lower-broadway-vela-nick-benjamin?photo=1",
+      "https://www.connectcre.com/stories/ray-vela-start-work-on-211m-nashville-venture/",
+      "https://culturedmag.com/article/2024/07/23/ray-nashville-residential-building"
+    ],
+    "last_verified": "2026-12-21"
   },
   {
     "name": "The Motley, Tower One",

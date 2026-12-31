@@ -121,7 +121,7 @@
     "name": "Rare Bird",
     "slug": "rare-bird-noelle",
     "status": "open",
-    "status_note": null,
+    "status_note": "Its Alpine Village holiday pop-up runs through January 24, 2027, no reservations needed. The rooftop can be booked for private events",
     "type": "hotel rooftop bar",
     "host_building": "Noelle",
     "neighborhood": "Downtown",
@@ -138,12 +138,14 @@
     "pool": null,
     "dress_code": null,
     "good_for": [],
-    "website": null,
+    "website": "https://www.noelle-nashville.com/dine-drink/rare-bird-rooftop-bar",
     "summary": "A stylish, tropical-feeling bar on the Noelle's top floor, with fireplaces and a DJ booth. Its views run east toward the river, the stadium and the pedestrian bridge.",
     "sources": [
       "https://nashvilleguru.com/54030/rooftop-bars-nashville",
       "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville",
-      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/"
+      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/",
+      "https://www.noelle-nashville.com/meetings-events",
+      "https://styleblueprint.com/events/alpine-village-at-rare-bird/"
     ],
     "last_verified": "2026-12-10"
   },
@@ -161,17 +163,18 @@
       "skyline"
     ],
     "winter": "partially covered",
-    "reservations": null,
+    "reservations": "accepted",
     "age_policy": null,
     "pool": "Rooftop pool and pool lounge; ask the hotel about access",
     "dress_code": null,
     "good_for": [],
-    "website": null,
+    "website": "https://www.exploretock.com/l27nashville/",
     "summary": "One of the highest hotel bars in town, 27 floors up at the Westin, with a glass-sided pool and both indoor and patio seating overlooking downtown.",
     "sources": [
       "https://nashvilleguru.com/54030/rooftop-bars-nashville",
       "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/",
-      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville"
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville",
+      "https://www.exploretock.com/l27nashville/"
     ],
     "last_verified": "2026-12-10"
   },
@@ -179,7 +182,7 @@
     "name": "Denim",
     "slug": "denim-the-joseph",
     "status": "open",
-    "status_note": "Reported closed with a spring 2026 reopening planned; the hotel's own site listed regular daily hours as of October 2026",
+    "status_note": "Through March 31, 2027, the rooftop runs as Summit, a winter pop-up with private fireside cabanas for up to six, two outdoor saunas and pool access",
     "type": "hotel rooftop bar",
     "host_building": "The Joseph, a Luxury Collection Hotel",
     "neighborhood": "SoBro",
@@ -202,7 +205,9 @@
     "sources": [
       "https://www.marriott.com/en-us/hotels/bnalj-the-joseph-a-luxury-collection-hotel-nashville/dining",
       "https://nashvilleguru.com/54030/rooftop-bars-nashville",
-      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville"
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville",
+      "https://nashvilleguru.com/businesses/summit-a-seasonal-residence-at-the-joseph",
+      "https://www.resortpass.com/hotels/the-joseph-nashville"
     ],
     "last_verified": "2026-12-10"
   },
@@ -371,7 +376,7 @@
       "Gulch"
     ],
     "winter": null,
-    "reservations": null,
+    "reservations": "groups only",
     "age_policy": null,
     "pool": null,
     "dress_code": null,
@@ -382,7 +387,8 @@
     "summary": "A 25th-floor bar at the Grand Hyatt with patio seating, fire pits, private cabanas and live music, looking over the Gulch and the skyline.",
     "sources": [
       "https://nashvilleguru.com/54030/rooftop-bars-nashville",
-      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville"
+      "https://usebounce.com/guides/nashville/rooftop-bars-in-nashville",
+      "https://www.therooftopguide.com/rooftop-bars-in-nashville/lou-na"
     ],
     "last_verified": "2026-12-10"
   },
