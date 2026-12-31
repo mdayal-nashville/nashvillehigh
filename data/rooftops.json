@@ -75,13 +75,15 @@
     "pool": null,
     "dress_code": null,
     "good_for": [
-      "groups"
+      "groups",
+      "brunch"
     ],
     "website": "https://www.1hotels.com/nashville/taste/harriets-rooftop",
-    "summary": "A 21-and-up bar on the 19th floor of the 1 Hotel with wide skyline views. Expect DJs on weekend and theme nights, a midweek happy hour, and VIP tables you can book ahead.",
+    "summary": "A 21-and-up bar on the 19th floor of the 1 Hotel with wide skyline views. Expect DJs on weekend and theme nights, a DJ brunch from Friday to Sunday afternoons, and VIP tables you can book ahead.",
     "sources": [
       "https://www.1hotels.com/nashville/taste/harriets-rooftop",
-      "https://nashvilleguru.com/54030/rooftop-bars-nashville"
+      "https://nashvilleguru.com/54030/rooftop-bars-nashville",
+      "https://www.1hotels.com/nashville/do/events/harriets-weekend-brunch"
     ],
     "last_verified": "2026-12-10"
   },
@@ -904,8 +906,8 @@
   {
     "name": "Nashville Underground",
     "slug": "nashville-underground",
-    "status": "unverified",
-    "status_note": "Only a 2020 guide (updated 2024) read; no 2025-2026 status source found within budget",
+    "status": "closed",
+    "status_note": "Closed permanently on May 31, 2026, after the DeGraw brothers left the business",
     "type": "honky-tonk rooftop",
     "host_building": "Nashville Underground",
     "neighborhood": "Lower Broadway",
@@ -921,11 +923,12 @@
       "dancing"
     ],
     "website": null,
-    "summary": "A multi-level Broadway bar whose rooftop has had real grass, cornhole, and a dance floor.",
+    "summary": "The multi-level Broadway bar at 105 Broadway, known for its double-deck rooftop, has closed. Do not list it.",
     "sources": [
-      "https://styleblueprint.com/everyday/best-rooftop-bars-nashville/"
+      "https://nashvilleguru.com/businesses/nashville-underground",
+      "https://www.suggest.com/famous-singers-nashville-bar-closes/2934391/"
     ],
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-28"
   },
   {
     "name": "Kid Rock's Big Honky Tonk & Steakhouse",

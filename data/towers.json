@@ -176,23 +176,33 @@
   {
     "name": "The Place at Fifth + Broadway",
     "slug": "the-place-at-fifth-and-broadway",
-    "tenure": null,
+    "tenure": "rental",
     "status": "completed",
     "neighborhood": "Downtown",
-    "address": null,
+    "address": "600 Broadway",
     "floors": 34,
     "height_ft": 415,
     "year_completed": 2020,
-    "units": null,
-    "developer": null,
-    "amenities": [],
+    "units": 386,
+    "developer": "Brookfield Properties",
+    "amenities": [
+      "resort-style pool",
+      "sundeck",
+      "fitness center",
+      "sauna and spa",
+      "recording and screening rooms",
+      "guest suites",
+      "24/7 grab-and-go market"
+    ],
     "price_note": null,
-    "summary": "This 2020 residential tower is part of the Fifth + Broadway complex, which has shops and a food hall at street level.",
+    "summary": "Tennessee's tallest apartment tower when it topped out in 2019, this 34-story rental rises above the Fifth + Broadway shops and food hall. Bozzuto manages it, and the amenity list runs to a resort-style pool, a sauna and a recording room.",
     "sources": [
+      "https://www.bozzuto.com/apartment-for-rent/tn/nashville/the-place-at-fifth-broadway",
+      "https://www.businesswire.com/news/home/20190731005046/en/Place-Broadway-Tennessee%E2%80%99s-Tallest-Rent-Residential-Tower",
+      "https://www.multihousingnews.com/?p=1004288864",
       "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "last_verified": "2026-12-28"
   },
   {
     "name": "Conrad Hotel and Residences (1600 West End)",
@@ -447,20 +457,27 @@
     "tenure": "condo",
     "status": "completed",
     "neighborhood": "Downtown",
-    "address": null,
+    "address": "555 Church St",
     "floors": 23,
     "height_ft": 236,
     "year_completed": 1999,
     "units": null,
-    "developer": null,
-    "amenities": [],
-    "price_note": null,
-    "summary": "The Cumberland is a 23-story downtown condominium building completed in 1999, one of the older towers on this list.",
-    "sources": [
-      "https://www.highrises.com/buildings/nashville_tn?page=2"
+    "developer": "Giarratana Development",
+    "amenities": [
+      "fitness center",
+      "concierge",
+      "outdoor grill and lounge",
+      "game room",
+      "garage parking"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "price_note": null,
+    "summary": "Downtown's first modern residential tower, opened in the late 1990s by developer Tony Giarratana a block from the Ryman. The 23-story condo building has a concierge and fitness center, and some top-floor penthouses span two levels.",
+    "sources": [
+      "https://www.highrises.com/buildings/nashville_tn/cumberland-condominiums_555-church-st_3196",
+      "https://nashvillelifestyles.com/at-home/high-rises-downtown-nashville",
+      "https://nashvilledowntown.com/go/the-cumberland"
+    ],
+    "last_verified": "2026-12-28"
   },
   {
     "name": "Adelicia",
@@ -496,21 +513,27 @@
     "tenure": "condo",
     "status": "completed",
     "neighborhood": "The Gulch",
-    "address": null,
+    "address": "700 12th Ave S",
     "floors": 14,
     "height_ft": 178,
     "year_completed": 2009,
     "units": 109,
     "developer": null,
-    "amenities": [],
-    "price_note": null,
-    "summary": "Terrazzo is a 14-story Gulch condo building with about 110 homes, completed in 2009.",
-    "sources": [
-      "https://www.highrises.com/buildings/nashville_tn?page=2",
-      "https://www.weichert.com/136264099/"
+    "amenities": [
+      "6th-floor pool terrace",
+      "24-hour concierge",
+      "underground parking",
+      "fitness room",
+      "dog run"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "price_note": null,
+    "summary": "Terrazzo is a 14-story Gulch building from 2009 with 109 condos above offices and shops. Residents share a sixth-floor pool terrace and a 24-hour concierge.",
+    "sources": [
+      "https://www.highrises.com/nashville/terrazzo-condos/",
+      "https://www.avisonyoung.us/properties/terrazzo-gulch",
+      "https://explorethegulch.com/go/terrazzo"
+    ],
+    "last_verified": "2026-12-28"
   },
   {
     "name": "The Residences at The Nashville EDITION",
@@ -599,7 +622,7 @@
   {
     "name": "The Motley, Tower One",
     "slug": "the-motley-tower-one",
-    "tenure": null,
+    "tenure": "rental",
     "status": "under construction",
     "neighborhood": "Midtown",
     "address": "1401 Church Street",
@@ -607,15 +630,16 @@
     "height_ft": 300,
     "year_completed": 2027,
     "units": 326,
-    "developer": null,
+    "developer": "IPB Properties",
     "amenities": [],
     "price_note": null,
-    "summary": "This is the first and only topped-out tower of a planned multi-tower development on a former dairy site in Midtown, with about 330 units due in 2027. The second and third towers are still proposals.",
+    "summary": "The first of three planned towers on a former dairy site at 14th and Church, this 26-story rental building topped out in October 2026 and expects its first residents in 2027. The full project is planned for nearly 1,200 homes.",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville"
+      "https://rejournals.com/charter-construction-celebrates-topping-out-of-the-motley-in-midtown-nashville/",
+      "https://www.connectcre.com/stories/work-on-massive-nashville-rental-community-underway/",
+      "https://hastingsarchitecture.com/article/the-motley-breaks-ground"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "last_verified": "2026-12-28"
   },
   {
     "name": "Voce",
@@ -627,17 +651,25 @@
     "floors": 25,
     "height_ft": 303,
     "year_completed": 2027,
-    "units": 194,
-    "developer": null,
-    "amenities": [],
-    "price_note": null,
-    "summary": "Voce is a Midtown condo tower that also includes about 60,000 sq ft of offices. In early 2026 it secured $130 million in construction financing.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Nashville",
-      "https://therealdeal.com/national/nashville/2026/03/11/dac-developments-closes-on-nashville-site-for-53-story-tower"
+    "units": null,
+    "developer": "Vastland Company",
+    "amenities": [
+      "25th-floor rooftop pool with cabanas",
+      "rooftop restaurant",
+      "spa",
+      "fitness center",
+      "10th-floor speakeasy",
+      "pet spa and dog park"
     ],
-    "last_verified": "2026-12-10",
-    "needs_review": true
+    "price_note": "Listings in 2025-2026 ran from about $530,000 for studios to $4.3 million for a penthouse.",
+    "summary": "Billed as Nashville's first condo-hotel, Voce lets owners live in their unit or put it into the hotel's rental program. The 25-story tower on the West End corridor is due in fall 2027, with a rooftop pool and restaurant on the 25th floor. Reports differ on the unit count, so we leave it blank.",
+    "sources": [
+      "https://nashvillelifestyles.com/living/voce-introduces-homeownership-powered-by-hospitality-as-the-/",
+      "https://www.connectcre.com/stories/nashville-condo-hotel-developer-secures-130m-construction-loan/",
+      "https://www.groundbreak.city/nashville/voce-hotel-residences-under-construction-nashville",
+      "https://www.coldwellbanker.com/tn/nashville/1717-hayes-st--2302/lid-P00800000GwQJ4eM3ZF5ysNv6mGkeXBjHIBeyfr5"
+    ],
+    "last_verified": "2026-12-28"
   },
   {
     "name": "The Residences at The St. Regis Nashville",
